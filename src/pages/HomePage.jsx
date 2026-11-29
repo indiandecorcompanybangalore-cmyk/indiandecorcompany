@@ -7,6 +7,7 @@ import {
   ChevronRight,
   Star,
   CheckCircle2,
+  XCircle,
   Home,
   Building2,
   Briefcase,
@@ -1191,6 +1192,310 @@ export const HomePage = () => {
                     ))}
                   </div>
                 </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      
+      {/* =========================================================================
+          SECTION 7.5: WHY CHOOSE IDC (DIFFERENTIATION COMPARISON MATRIX)
+          ========================================================================= */}
+      <section
+        id="why-idc"
+        style={{
+          padding: '90px 0',
+          backgroundColor: '#111317',
+          color: '#FFFFFF',
+          borderTop: '1px solid rgba(255, 255, 255, 0.06)',
+          position: 'relative'
+        }}
+      >
+        <div className="container-custom">
+          <div style={{ textAlign: 'center', maxWidth: '780px', margin: '0 auto 50px' }}>
+            <span
+              style={{
+                fontSize: '0.72rem',
+                fontWeight: 600,
+                letterSpacing: '0.18em',
+                color: 'var(--color-gold)',
+                textTransform: 'uppercase',
+                display: 'block',
+                marginBottom: '8px'
+              }}
+            >
+              THE IDC ADVANTAGE
+            </span>
+            <h2
+              style={{
+                fontFamily: 'var(--font-serif)',
+                fontSize: 'clamp(2rem, 3.4vw, 2.8rem)',
+                fontWeight: 600,
+                color: '#FFFFFF',
+                marginBottom: '16px'
+              }}
+            >
+              Why Indian Decor Company Stands Apart
+            </h2>
+            <p style={{ fontSize: '0.94rem', color: '#9CA3AF', lineHeight: 1.6 }}>
+              Compare our direct factory manufacturing, transparent itemized BOQ, and dedicated Bangalore site supervision against conventional unorganized contractors and startup design portals.
+            </p>
+          </div>
+
+          {/* Comparison Table / Grid (Responsive Desktop & Mobile) */}
+          <div
+            style={{
+              overflowX: 'auto',
+              borderRadius: '16px',
+              border: '1px solid rgba(255, 255, 255, 0.08)',
+              backgroundColor: '#161922',
+              boxShadow: '0 20px 40px rgba(0,0,0,0.4)'
+            }}
+          >
+            <table style={{ width: '100%', minWidth: '700px', borderCollapse: 'collapse', textAlign: 'left' }}>
+              <thead>
+                <tr style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.1)', backgroundColor: '#1A1E29' }}>
+                  <th style={{ padding: '20px 24px', fontSize: '0.82rem', fontWeight: 600, color: '#9CA3AF', textTransform: 'uppercase', letterSpacing: '0.08em', width: '25%' }}>
+                    Comparison Metric
+                  </th>
+                  <th style={{ padding: '20px 24px', fontSize: '0.88rem', fontWeight: 700, color: 'var(--color-gold)', backgroundColor: 'rgba(197, 168, 128, 0.1)', borderLeft: '1px solid rgba(197, 168, 128, 0.25)', borderRight: '1px solid rgba(197, 168, 128, 0.25)', width: '33%' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      <Sparkles size={16} color="var(--color-gold)" />
+                      <span>Indian Decor Company</span>
+                    </div>
+                  </th>
+                  <th style={{ padding: '20px 24px', fontSize: '0.82rem', fontWeight: 600, color: '#9CA3AF', textTransform: 'uppercase', letterSpacing: '0.08em', width: '21%' }}>
+                    Local Contractors
+                  </th>
+                  <th style={{ padding: '20px 24px', fontSize: '0.82rem', fontWeight: 600, color: '#9CA3AF', textTransform: 'uppercase', letterSpacing: '0.08em', width: '21%' }}>
+                    Design Aggregators
+                  </th>
+                </tr>
+              </thead>
+              <tbody style={{ fontSize: '0.88rem', color: '#D1D5DB' }}>
+                {[
+                  {
+                    feature: 'Manufacturing & Joinery',
+                    idc: 'In-house Bangalore workshop with German CNC cutting & PUR hermetic edge-banding.',
+                    local: 'Manual on-site carpentry with hand saws; uneven edges and toxic dust in your flat.',
+                    aggregator: 'Outsourced to lowest-bidding third-party workshops with variable quality control.'
+                  },
+                  {
+                    feature: 'Material Grade Guarantee',
+                    idc: '100% genuine IS:710 Marine Grade & BWR plywood with factory brand-stamped certification.',
+                    local: 'Unverified commercial ply mixed with MDF without written quality certificates.',
+                    aggregator: 'Standard packages frequently utilize particle board or low-density engineered wood.'
+                  },
+                  {
+                    feature: 'Pricing & Cost Model',
+                    idc: 'Factory-direct itemized BOQ with 0% intermediary markup or showroom retail commissions.',
+                    local: 'Vague lump-sum estimates leading to continuous mid-project cost escalations.',
+                    aggregator: '25%–35% platform overhead and marketing acquisition commissions embedded in quotes.'
+                  },
+                  {
+                    feature: 'Execution & Handover',
+                    idc: 'Scheduled 45-day turnkey delivery with milestone-linked tracking and dedicated site engineer.',
+                    local: 'Frequent labor absenteeism; 2-month schedules frequently stretch to 6+ months.',
+                    aggregator: 'High project manager turnover; site visits delegated to junior contract supervisors.'
+                  },
+                  {
+                    feature: 'Hardware & Warranty',
+                    idc: 'Original Blum, Hettich & Hafele fittings with up to 10-year structural warranty on cabinetry.',
+                    local: 'Duplicate or local hardware with zero written warranty or post-handover support.',
+                    aggregator: 'Restrictive warranty clauses with lengthy ticket resolution and dispute cycles.'
+                  }
+                ].map((row, idx) => (
+                  <tr
+                    key={idx}
+                    style={{
+                      borderBottom: idx === 4 ? 'none' : '1px solid rgba(255, 255, 255, 0.06)',
+                      backgroundColor: idx % 2 === 0 ? 'transparent' : 'rgba(255, 255, 255, 0.02)'
+                    }}
+                  >
+                    <td style={{ padding: '18px 24px', fontWeight: 600, color: '#FFFFFF', verticalAlign: 'top' }}>
+                      {row.feature}
+                    </td>
+                    <td
+                      style={{
+                        padding: '18px 24px',
+                        backgroundColor: 'rgba(197, 168, 128, 0.06)',
+                        borderLeft: '1px solid rgba(197, 168, 128, 0.25)',
+                        borderRight: '1px solid rgba(197, 168, 128, 0.25)',
+                        verticalAlign: 'top'
+                      }}
+                    >
+                      <div style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}>
+                        <CheckCircle2 size={16} color="#10B981" style={{ flexShrink: 0, marginTop: '2px' }} />
+                        <span style={{ color: '#F3F4F6', lineHeight: 1.5 }}>{row.idc}</span>
+                      </div>
+                    </td>
+                    <td style={{ padding: '18px 24px', color: '#9CA3AF', verticalAlign: 'top' }}>
+                      <div style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}>
+                        <XCircle size={16} color="#EF4444" style={{ flexShrink: 0, marginTop: '2px' }} />
+                        <span style={{ lineHeight: 1.5 }}>{row.local}</span>
+                      </div>
+                    </td>
+                    <td style={{ padding: '18px 24px', color: '#9CA3AF', verticalAlign: 'top' }}>
+                      <div style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}>
+                        <XCircle size={16} color="#F59E0B" style={{ flexShrink: 0, marginTop: '2px' }} />
+                        <span style={{ lineHeight: 1.5 }}>{row.aggregator}</span>
+                      </div>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div style={{ textAlign: 'center', marginTop: '30px' }}>
+            <Link
+              to="/furniture-manufacturer/"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                fontSize: '0.88rem',
+                color: 'var(--color-gold)',
+                fontWeight: 600,
+                textDecoration: 'none'
+              }}
+            >
+              <span>Tour our Bangalore manufacturing atelier and woodworking facility</span>
+              <ArrowRight size={14} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================================
+          SECTION 7.6: BUYER'S GUIDE ("HOW TO CHOOSE THE BEST INTERIOR DESIGNER IN BANGALORE")
+          ========================================================================= */}
+      <section
+        id="buyers-guide"
+        style={{
+          padding: '90px 0',
+          backgroundColor: '#16181F',
+          color: '#FFFFFF',
+          borderTop: '1px solid rgba(255, 255, 255, 0.06)'
+        }}
+      >
+        <div className="container-custom">
+          <div style={{ maxWidth: '800px', marginBottom: '45px' }}>
+            <span
+              style={{
+                fontSize: '0.72rem',
+                fontWeight: 600,
+                letterSpacing: '0.18em',
+                color: 'var(--color-gold)',
+                textTransform: 'uppercase',
+                display: 'block',
+                marginBottom: '8px'
+              }}
+            >
+              2026 HOMEOWNER’S GUIDE
+            </span>
+            <h2
+              style={{
+                fontFamily: 'var(--font-serif)',
+                fontSize: 'clamp(2rem, 3.4vw, 2.8rem)',
+                fontWeight: 600,
+                color: '#FFFFFF',
+                marginBottom: '16px'
+              }}
+            >
+              How to Choose the Best Interior Designer in Bangalore
+            </h2>
+            <p style={{ fontSize: '0.94rem', color: '#9CA3AF', lineHeight: 1.6 }}>
+              Navigating interior proposals for 2BHK and 3BHK flats in Bangalore requires knowing what questions to ask before signing. Here is the 4-point verification checklist used by informed homeowners:
+            </p>
+          </div>
+
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              gap: '24px',
+              marginBottom: '40px'
+            }}
+          >
+            {[
+              {
+                num: '01',
+                title: 'Demand an Itemized Bill of Quantities (BOQ)',
+                desc: 'Avoid broad "per square foot" pricing models. A transparent BOQ itemizes board core thickness (18mm carcass vs 16mm), inner laminate grade (0.8mm vs 1mm), and hardware models so no hidden charges arise later.',
+                link: '/blog/interior-design-cost-in-bangalore-guide/',
+                linkText: 'Read Bangalore Pricing Guide'
+              },
+              {
+                num: '02',
+                title: 'Select Climate-Calibrated Materials',
+                desc: 'Bangalore’s seasonal humidity shifts demand IS:710 Marine Plywood for kitchens and washroom vanities, with Boiling Water Resistant (BWR) ply for wardrobes. Never accept raw particle board near plumbing lines.',
+                link: '/materials/',
+                linkText: 'Explore Material Standards'
+              },
+              {
+                num: '03',
+                title: 'Verify Factory Edge-Banding vs Hand Work',
+                desc: 'Factory-pressed edges using high-temperature hot-melt glue hermetically seal boards against moisture and peeling. On-site manual contact adhesive fails within 2 to 3 years and creates uneven, sharp seams.',
+                link: '/furniture-manufacturer/',
+                linkText: 'Inspect Factory Joinery'
+              },
+              {
+                num: '04',
+                title: 'Ensure Gated Community Protocol Compliance',
+                desc: 'Bangalore societies (Whitefield, Sarjapur, Manyata, Hebbal) have strict 10 AM–6 PM work rules and noise curfews. Pre-manufacturing modular modules off-site ensures on-site flat assembly completes in just 10–14 days.',
+                link: '/locations/',
+                linkText: 'View Service Coverage'
+              }
+            ].map((card, idx) => (
+              <div
+                key={idx}
+                style={{
+                  padding: '28px',
+                  backgroundColor: '#1C1F28',
+                  borderRadius: '14px',
+                  border: '1px solid rgba(255, 255, 255, 0.08)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  justifyContent: 'space-between'
+                }}
+              >
+                <div>
+                  <span
+                    style={{
+                      fontFamily: 'var(--font-serif)',
+                      fontSize: '1.8rem',
+                      fontWeight: 700,
+                      color: 'var(--color-gold)',
+                      display: 'block',
+                      marginBottom: '12px'
+                    }}
+                  >
+                    {card.num}
+                  </span>
+                  <h3 style={{ fontSize: '1.1rem', fontWeight: 600, color: '#FFFFFF', marginBottom: '10px' }}>
+                    {card.title}
+                  </h3>
+                  <p style={{ fontSize: '0.88rem', color: '#9CA3AF', lineHeight: 1.6, marginBottom: '20px' }}>
+                    {card.desc}
+                  </p>
+                </div>
+                <Link
+                  to={card.link}
+                  style={{
+                    fontSize: '0.82rem',
+                    fontWeight: 600,
+                    color: 'var(--color-gold)',
+                    textDecoration: 'none',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '6px'
+                  }}
+                >
+                  <span>{card.linkText}</span>
+                  <ArrowRight size={13} />
+                </Link>
               </div>
             ))}
           </div>
