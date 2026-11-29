@@ -1277,31 +1277,83 @@ export const HomePage = () => {
                 {[
                   {
                     feature: 'Manufacturing & Joinery',
-                    idc: 'In-house Bangalore workshop with German CNC cutting & PUR hermetic edge-banding.',
+                    idc: (
+                      <span>
+                        In-house{' '}
+                        <Link to="/furniture-manufacturer/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                          Bangalore workshop
+                        </Link>{' '}
+                        with German CNC cutting &amp; PUR edge-banding for{' '}
+                        <Link to="/services/modular-furniture/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                          modular furniture
+                        </Link>
+                        .
+                      </span>
+                    ),
                     local: 'Manual on-site carpentry with hand saws; uneven edges and toxic dust in your flat.',
                     aggregator: 'Outsourced to lowest-bidding third-party workshops with variable quality control.'
                   },
                   {
                     feature: 'Material Grade Guarantee',
-                    idc: '100% genuine IS:710 Marine Grade & BWR plywood with factory brand-stamped certification.',
+                    idc: (
+                      <span>
+                        100% genuine{' '}
+                        <Link to="/materials/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                          IS:710 Marine Grade &amp; BWR plywood
+                        </Link>{' '}
+                        with factory brand-stamped certification.
+                      </span>
+                    ),
                     local: 'Unverified commercial ply mixed with MDF without written quality certificates.',
                     aggregator: 'Standard packages frequently utilize particle board or low-density engineered wood.'
                   },
                   {
                     feature: 'Pricing & Cost Model',
-                    idc: 'Factory-direct itemized BOQ with 0% intermediary markup or showroom retail commissions.',
+                    idc: (
+                      <span>
+                        Factory-direct itemized BOQ with 0% middleman markup. See our{' '}
+                        <Link to="/blog/2bhk-interior-design-cost-in-bangalore/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                          2BHK
+                        </Link>{' '}
+                        &amp;{' '}
+                        <Link to="/blog/3bhk-interior-design-cost-in-bangalore/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                          3BHK cost guides
+                        </Link>
+                        .
+                      </span>
+                    ),
                     local: 'Vague lump-sum estimates leading to continuous mid-project cost escalations.',
                     aggregator: '25%–35% platform overhead and marketing acquisition commissions embedded in quotes.'
                   },
                   {
                     feature: 'Execution & Handover',
-                    idc: 'Scheduled 45-day turnkey delivery with milestone-linked tracking and dedicated site engineer.',
+                    idc: (
+                      <span>
+                        Scheduled 45-day{' '}
+                        <Link to="/services/turnkey-interior-solutions/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                          turnkey interior delivery
+                        </Link>{' '}
+                        with milestone-linked tracking and dedicated site engineer.
+                      </span>
+                    ),
                     local: 'Frequent labor absenteeism; 2-month schedules frequently stretch to 6+ months.',
                     aggregator: 'High project manager turnover; site visits delegated to junior contract supervisors.'
                   },
                   {
                     feature: 'Hardware & Warranty',
-                    idc: 'Original Blum, Hettich & Hafele fittings with up to 10-year structural warranty on cabinetry.',
+                    idc: (
+                      <span>
+                        Original Blum, Hettich &amp; Hafele fittings with up to 10-year structural warranty on{' '}
+                        <Link to="/services/modular-kitchen/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                          modular kitchens
+                        </Link>{' '}
+                        &amp;{' '}
+                        <Link to="/services/wardrobe-design/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                          wardrobes
+                        </Link>
+                        .
+                      </span>
+                    ),
                     local: 'Duplicate or local hardware with zero written warranty or post-handover support.',
                     aggregator: 'Restrictive warranty clauses with lengthy ticket resolution and dispute cycles.'
                   }
@@ -1348,21 +1400,37 @@ export const HomePage = () => {
             </table>
           </div>
 
-          <div style={{ textAlign: 'center', marginTop: '30px' }}>
-            <Link
-              to="/furniture-manufacturer/"
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                fontSize: '0.88rem',
-                color: 'var(--color-gold)',
-                fontWeight: 600,
-                textDecoration: 'none'
-              }}
-            >
-              <span>Tour our Bangalore manufacturing atelier and woodworking facility</span>
-              <ArrowRight size={14} />
+          <div
+            style={{
+              display: 'flex',
+              flexWrap: 'wrap',
+              justifyContent: 'center',
+              alignItems: 'center',
+              gap: '14px',
+              marginTop: '32px',
+              padding: '16px 20px',
+              backgroundColor: 'rgba(255, 255, 255, 0.02)',
+              borderRadius: '12px',
+              border: '1px solid rgba(255, 255, 255, 0.06)',
+              fontSize: '0.85rem',
+              color: '#9CA3AF'
+            }}
+          >
+            <span style={{ fontWeight: 600, color: '#FFFFFF' }}>Explore Core Benchmarks:</span>
+            <Link to="/materials/" style={{ color: 'var(--color-gold)', textDecoration: 'none', fontWeight: 500 }}>
+              Material Standards &rarr;
+            </Link>
+            <span style={{ color: 'rgba(255,255,255,0.2)' }}>•</span>
+            <Link to="/blog/interior-design-cost-in-bangalore-guide/" style={{ color: 'var(--color-gold)', textDecoration: 'none', fontWeight: 500 }}>
+              Bangalore Cost Guide &rarr;
+            </Link>
+            <span style={{ color: 'rgba(255,255,255,0.2)' }}>•</span>
+            <Link to="/furniture-manufacturer/" style={{ color: 'var(--color-gold)', textDecoration: 'none', fontWeight: 500 }}>
+              Woodworking Atelier &rarr;
+            </Link>
+            <span style={{ color: 'rgba(255,255,255,0.2)' }}>•</span>
+            <Link to="/services/residential-interiors/" style={{ color: 'var(--color-gold)', textDecoration: 'none', fontWeight: 500 }}>
+              Residential Interiors &rarr;
             </Link>
           </div>
         </div>
@@ -1407,7 +1475,19 @@ export const HomePage = () => {
               How to Choose the Best Interior Designer in Bangalore
             </h2>
             <p style={{ fontSize: '0.94rem', color: '#9CA3AF', lineHeight: 1.6 }}>
-              Navigating interior proposals for 2BHK and 3BHK flats in Bangalore requires knowing what questions to ask before signing. Here is the 4-point verification checklist used by informed homeowners:
+              Navigating interior proposals for{' '}
+              <Link to="/blog/2bhk-interior-design-cost-in-bangalore/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                2BHK flats
+              </Link>
+              ,{' '}
+              <Link to="/blog/3bhk-interior-design-cost-in-bangalore/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                3BHK apartments
+              </Link>
+              , or{' '}
+              <Link to="/services/luxury-villa-interiors/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                luxury villas
+              </Link>{' '}
+              in Bangalore requires evaluating manufacturing capabilities, material grades, and society compliance:
             </p>
           </div>
 
@@ -1423,30 +1503,77 @@ export const HomePage = () => {
               {
                 num: '01',
                 title: 'Demand an Itemized Bill of Quantities (BOQ)',
-                desc: 'Avoid broad "per square foot" pricing models. A transparent BOQ itemizes board core thickness (18mm carcass vs 16mm), inner laminate grade (0.8mm vs 1mm), and hardware models so no hidden charges arise later.',
+                desc: (
+                  <span>
+                    Avoid broad &quot;per square foot&quot; pricing models. A transparent BOQ itemizes board core thickness (18mm carcass vs 16mm), inner laminate grade (0.8mm vs 1mm), and hardware models. Explore our dedicated{' '}
+                    <Link to="/blog/2bhk-interior-design-cost-in-bangalore/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                      2 BHK
+                    </Link>{' '}
+                    and{' '}
+                    <Link to="/blog/3bhk-interior-design-cost-in-bangalore/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                      3 BHK budget guides
+                    </Link>
+                    .
+                  </span>
+                ),
                 link: '/blog/interior-design-cost-in-bangalore-guide/',
-                linkText: 'Read Bangalore Pricing Guide'
+                linkText: 'Read Full Bangalore Cost Guide'
               },
               {
                 num: '02',
                 title: 'Select Climate-Calibrated Materials',
-                desc: 'Bangalore’s seasonal humidity shifts demand IS:710 Marine Plywood for kitchens and washroom vanities, with Boiling Water Resistant (BWR) ply for wardrobes. Never accept raw particle board near plumbing lines.',
+                desc: (
+                  <span>
+                    Bangalore’s seasonal humidity shifts demand IS:710 Marine Plywood for{' '}
+                    <Link to="/services/modular-kitchen/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                      modular kitchens
+                    </Link>{' '}
+                    and vanities, with Boiling Water Resistant (BWR) ply for{' '}
+                    <Link to="/services/wardrobe-design/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                      bedroom wardrobes
+                    </Link>
+                    . Never accept raw particle board near plumbing lines.
+                  </span>
+                ),
                 link: '/materials/',
                 linkText: 'Explore Material Standards'
               },
               {
                 num: '03',
                 title: 'Verify Factory Edge-Banding vs Hand Work',
-                desc: 'Factory-pressed edges using high-temperature hot-melt glue hermetically seal boards against moisture and peeling. On-site manual contact adhesive fails within 2 to 3 years and creates uneven, sharp seams.',
+                desc: (
+                  <span>
+                    Factory-pressed edges using high-temperature hot-melt PUR glue hermetically seal boards against moisture and peeling. On-site rubber adhesive fails within 2–3 years. Discover our{' '}
+                    <Link to="/services/modular-furniture/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                      modular furniture
+                    </Link>{' '}
+                    and{' '}
+                    <Link to="/services/custom-furniture/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+                      custom furniture fabrication
+                    </Link>
+                    .
+                  </span>
+                ),
                 link: '/furniture-manufacturer/',
                 linkText: 'Inspect Factory Joinery'
               },
               {
                 num: '04',
                 title: 'Ensure Gated Community Protocol Compliance',
-                desc: 'Bangalore societies (Whitefield, Sarjapur, Manyata, Hebbal) have strict 10 AM–6 PM work rules and noise curfews. Pre-manufacturing modular modules off-site ensures on-site flat assembly completes in just 10–14 days.',
+                desc: (
+                  <span>
+                    Bangalore societies in{' '}
+                    <Link to="/locations/whitefield/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>Whitefield</Link>,{' '}
+                    <Link to="/locations/sarjapur-road/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>Sarjapur Road</Link>, and{' '}
+                    <Link to="/locations/hebbal/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>Hebbal</Link>{' '}
+                    enforce strict 10 AM–6 PM work rules. Pre-manufacturing off-site ensures our{' '}
+                    <Link to="/services/residential-interiors/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>residential</Link> &amp;{' '}
+                    <Link to="/services/turnkey-interior-solutions/" style={{ color: 'var(--color-gold)', textDecoration: 'underline', textUnderlineOffset: '2px' }}>turnkey installations</Link>{' '}
+                    finish on-site in 10–14 days.
+                  </span>
+                ),
                 link: '/locations/',
-                linkText: 'View Service Coverage'
+                linkText: 'View All Bangalore Locations'
               }
             ].map((card, idx) => (
               <div
@@ -1477,9 +1604,9 @@ export const HomePage = () => {
                   <h3 style={{ fontSize: '1.1rem', fontWeight: 600, color: '#FFFFFF', marginBottom: '10px' }}>
                     {card.title}
                   </h3>
-                  <p style={{ fontSize: '0.88rem', color: '#9CA3AF', lineHeight: 1.6, marginBottom: '20px' }}>
+                  <div style={{ fontSize: '0.88rem', color: '#9CA3AF', lineHeight: 1.6, marginBottom: '20px' }}>
                     {card.desc}
-                  </p>
+                  </div>
                 </div>
                 <Link
                   to={card.link}
@@ -1498,6 +1625,76 @@ export const HomePage = () => {
                 </Link>
               </div>
             ))}
+          </div>
+
+          <div
+            style={{
+              padding: '24px',
+              backgroundColor: '#1C1F28',
+              borderRadius: '12px',
+              border: '1px solid rgba(255, 255, 255, 0.08)',
+              display: 'flex',
+              flexWrap: 'wrap',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: '16px'
+            }}
+          >
+            <div>
+              <h4 style={{ fontSize: '1rem', fontWeight: 600, color: '#FFFFFF', marginBottom: '4px' }}>
+                Planning your home interior scope in Bangalore?
+              </h4>
+              <p style={{ fontSize: '0.85rem', color: '#9CA3AF', margin: 0 }}>
+                Explore comprehensive pricing guides for{' '}
+                <Link to="/blog/2bhk-interior-design-cost-in-bangalore/" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>
+                  2 BHK flats
+                </Link>
+                ,{' '}
+                <Link to="/blog/3bhk-interior-design-cost-in-bangalore/" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>
+                  3 BHK apartments
+                </Link>
+                , and{' '}
+                <Link to="/services/luxury-villa-interiors/" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>
+                  luxury villas
+                </Link>
+                .
+              </p>
+            </div>
+            <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+              <Link
+                to="/blog/interior-design-cost-in-bangalore-guide/"
+                className="btn-gold"
+                style={{
+                  fontSize: '0.82rem',
+                  padding: '10px 18px',
+                  borderRadius: '8px',
+                  textDecoration: 'none',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px'
+                }}
+              >
+                <span>Read Full Cost Guide</span>
+                <ArrowRight size={13} />
+              </Link>
+              <Link
+                to="/materials/"
+                style={{
+                  fontSize: '0.82rem',
+                  padding: '10px 18px',
+                  borderRadius: '8px',
+                  border: '1px solid rgba(255, 255, 255, 0.15)',
+                  color: '#FFFFFF',
+                  textDecoration: 'none',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  backgroundColor: 'rgba(255, 255, 255, 0.03)'
+                }}
+              >
+                <span>Material Benchmark</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>

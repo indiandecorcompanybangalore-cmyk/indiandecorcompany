@@ -84,57 +84,58 @@ routes.push({
           <tbody>
             <tr>
               <td><strong>Manufacturing &amp; Joinery</strong></td>
-              <td>In-house Bangalore workshop with German CNC cutting and PUR edge-banding.</td>
+              <td>In-house <a href="/furniture-manufacturer/">Bangalore manufacturing workshop</a> with German CNC cutting and PUR edge-banding for <a href="/services/modular-furniture/">modular furniture</a>.</td>
               <td>Manual on-site carpentry with hand saws, uneven edges, and dust in your home.</td>
               <td>Outsourced to third-party sub-contractors with inconsistent quality control.</td>
             </tr>
             <tr>
               <td><strong>Material Authenticity</strong></td>
-              <td>100% genuine IS:710 Marine Grade &amp; BWR plywood with factory brand stamping.</td>
+              <td>100% genuine <a href="/materials/">IS:710 Marine Grade &amp; BWR plywood</a> with factory brand stamping and quality certification.</td>
               <td>Unverified commercial plywood mixed with MDF without written grade certificates.</td>
               <td>Standard packages often utilize particle board or low-density engineered wood.</td>
             </tr>
             <tr>
               <td><strong>Pricing Transparency</strong></td>
-              <td>Factory-direct itemized BOQ with 0% middleman or showroom markups.</td>
+              <td>Factory-direct itemized BOQ with 0% middleman markups. Compare our <a href="/blog/2bhk-interior-design-cost-in-bangalore/">2 BHK interior cost guide</a> and <a href="/blog/3bhk-interior-design-cost-in-bangalore/">3 BHK interior cost guide</a>.</td>
               <td>Lump-sum estimates with hidden costs and frequent mid-project price escalations.</td>
               <td>High sales commissions (25-35%) embedded to cover platform overheads.</td>
             </tr>
             <tr>
               <td><strong>Timeline &amp; Handover</strong></td>
-              <td>Scheduled 45-day turnkey delivery with milestone-linked progress tracking.</td>
+              <td>Scheduled 45-day <a href="/services/turnkey-interior-solutions/">turnkey interior delivery</a> with milestone-linked progress tracking and dedicated site supervision.</td>
               <td>Unpredictable delays; projects frequently extend 2-4 months beyond schedule.</td>
               <td>Multiple project manager handoffs and communication bottlenecks.</td>
             </tr>
             <tr>
               <td><strong>Hardware &amp; Warranty</strong></td>
-              <td>Certified hardware (Blum, Hettich, Hafele) with 10-year structural warranty.</td>
+              <td>Certified hardware (Blum, Hettich, Hafele) with 10-year structural warranty on <a href="/services/modular-kitchen/">modular kitchens</a> and <a href="/services/wardrobe-design/">custom wardrobes</a>.</td>
               <td>Unbranded or duplicate fittings with no written warranty or after-sales service.</td>
               <td>Multi-week support turnaround with strict warranty dispute caveats.</td>
             </tr>
           </tbody>
         </table>
+        <p><a href="/materials/">Review IDC material benchmarks</a> | <a href="/blog/interior-design-cost-in-bangalore-guide/">Bangalore interior design cost guide</a> | <a href="/furniture-manufacturer/">Bangalore custom furniture manufacturing facility</a> | <a href="/services/residential-interiors/">Residential interior solutions</a></p>
       </section>
       <section>
         <h2>How to Choose the Best Interior Designer in Bangalore: 2026 Homeowner's Guide</h2>
-        <p>Choosing an interior designer for a 2BHK, 3BHK flat, or luxury villa in Bangalore requires evaluating manufacturing capabilities, material grades, and society compliance:</p>
+        <p>Choosing an interior designer for a <a href="/blog/2bhk-interior-design-cost-in-bangalore/">2BHK flat</a>, <a href="/blog/3bhk-interior-design-cost-in-bangalore/">3BHK apartment</a>, or <a href="/services/luxury-villa-interiors/">luxury villa</a> in Bangalore requires evaluating manufacturing capabilities, material grades, and society compliance:</p>
         <div>
           <h3>1. Insist on a Detailed Itemized Bill of Quantities (BOQ)</h3>
-          <p>Never sign a contract based on a flat "per square foot" rate. A true BOQ specifies the exact board thickness (18mm carcass vs 16mm), laminate thickness (1mm internal vs 0.8mm), edge-banding thickness (2mm impact-resistant), and hardware series (soft-close hinges, tandem boxes).</p>
+          <p>Never sign a contract based on a flat "per square foot" rate. A true BOQ specifies the exact board thickness (18mm carcass vs 16mm), laminate thickness (1mm internal vs 0.8mm), edge-banding thickness (2mm impact-resistant), and hardware series. Compare detailed estimates in our <a href="/blog/interior-design-cost-in-bangalore-guide/">Bangalore interior design cost guide</a> or review specific <a href="/blog/2bhk-interior-design-cost-in-bangalore/">2 BHK flat budgets</a> and <a href="/blog/3bhk-interior-design-cost-in-bangalore/">3 BHK home interior costs</a>.</p>
         </div>
         <div>
           <h3>2. Match Material Grades to Bangalore's Microclimate</h3>
-          <p>Bangalore's seasonal weather patterns require moisture-resistant core materials. Insist on IS:710 Marine Plywood for modular kitchens and bathroom vanities, and calibrated Boiling Water Resistant (BWR) plywood for bedroom wardrobes. Avoid raw particle board in areas with plumbing lines.</p>
+          <p>Bangalore's seasonal weather patterns require moisture-resistant core materials. Insist on IS:710 Marine Plywood for <a href="/services/modular-kitchen/">modular kitchens</a> and bathroom vanities, and calibrated Boiling Water Resistant (BWR) plywood for <a href="/services/wardrobe-design/">bedroom wardrobes</a>. Avoid raw particle board in areas with plumbing lines. Inspect our full <a href="/materials/">interior material standards and ply benchmarks</a>.</p>
         </div>
         <div>
           <h3>3. Choose Factory Precision Over On-Site Carpentry</h3>
-          <p>Modular furniture manufactured in an in-house factory utilizes hot-melt edge-banding that hermetically seals board edges against moisture penetration. On-site carpentry relies on manual rubber-based adhesives that degrade and peel after 2 to 3 years.</p>
+          <p>Modular furniture manufactured in an in-house factory utilizes hot-melt edge-banding that hermetically seals board edges against moisture penetration. On-site carpentry relies on manual rubber-based adhesives that degrade and peel after 2 to 3 years. Learn more about our <a href="/furniture-manufacturer/">Bangalore furniture manufacturing atelier</a> and inspect our <a href="/services/modular-furniture/">modular furniture systems</a> and <a href="/services/custom-furniture/">custom furniture fabrication</a>.</p>
         </div>
         <div>
           <h3>4. Verify Gated Community Society Compliance</h3>
-          <p>Bangalore residential societies (in Whitefield, Sarjapur Road, Manyata, Hebbal, and Electronic City) enforce strict working hours (typically 10:00 AM to 6:00 PM) and elevator usage rules. An experienced interior firm conducts heavy manufacturing off-site, reducing on-site installation to 10-14 days.</p>
+          <p>Bangalore residential societies (in <a href="/locations/whitefield/">Whitefield</a>, <a href="/locations/sarjapur-road/">Sarjapur Road</a>, <a href="/locations/nagavara/">Manyata/Nagavara</a>, and <a href="/locations/hebbal/">Hebbal</a>) enforce strict working hours (typically 10:00 AM to 6:00 PM) and elevator usage rules. Conducting heavy joinery off-site ensures our <a href="/services/residential-interiors/">residential interior design</a> and <a href="/services/turnkey-interior-solutions/">turnkey projects</a> finish on-site installation in just 10-14 days. Explore all our <a href="/locations/">Bangalore interior design service locations</a>.</p>
         </div>
-        <p>Ready to plan your space? <a href="/blog/interior-design-cost-in-bangalore-guide/">Review our Bangalore interior cost guide</a>, inspect our <a href="/furniture-manufacturer/">custom furniture manufacturing workshop</a>, or <a href="/contact/">schedule a free design consultation</a>.</p>
+        <p>Ready to plan your space? Review our comprehensive <a href="/blog/interior-design-cost-in-bangalore-guide/">Bangalore interior cost guide</a>, inspect our <a href="/materials/">materials benchmark</a>, tour our <a href="/furniture-manufacturer/">custom furniture manufacturing workshop</a>, or <a href="/contact/">schedule a free design consultation</a>.</p>
       </section>
       <section>
         <h2>What to Prepare Before a Consultation</h2>
