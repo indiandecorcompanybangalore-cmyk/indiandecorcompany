@@ -16,7 +16,10 @@ import {
   Lightbulb,
   PanelsTopLeft,
   Sofa,
-  Sparkles
+  Sparkles,
+  Utensils,
+  Crown,
+  Layers
 } from 'lucide-react';
 import { BeforeAfterSlider } from '../components/ui/BeforeAfterSlider';
 import { OpeningScreen } from '../components/ui/OpeningScreen';
@@ -116,21 +119,27 @@ export const HomePage = () => {
       author: "Priya Sharma",
       role: "Homeowner, Bangalore",
       rating: 5,
-      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&q=80"
+      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&q=80",
+      serviceLink: "/services/residential-interiors/",
+      serviceLabel: "Residential Interiors"
     },
     {
       quote: "Excellent team, great design ideas and timely execution. Highly recommend IDC for office interiors.",
       author: "Rahul Mehta",
       role: "Business Owner",
       rating: 5,
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80"
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80",
+      serviceLink: "/services/office-interiors/",
+      serviceLabel: "Office Interiors"
     },
     {
       quote: "From design to execution, everything was seamless. Our retail space looks amazing and customer dwell time has doubled!",
       author: "Sneha Iyer",
       role: "Retail Store Owner",
       rating: 5,
-      avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=160&q=80"
+      avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=160&q=80",
+      serviceLink: "/services/retail-interiors/",
+      serviceLabel: "Retail Fitouts"
     }
   ];
 
@@ -224,14 +233,15 @@ export const HomePage = () => {
                 marginBottom: '20px',
                 display: 'flex',
                 alignItems: 'center',
-                gap: '8px'
+                gap: '8px',
+                flexWrap: 'wrap'
               }}
             >
-              <span>INTERIOR DESIGN</span>
+              <Link to="/services/residential-interiors/" style={{ color: 'var(--color-gold)', textDecoration: 'none' }}>INTERIOR DESIGN</Link>
               <span style={{ color: 'rgba(255, 255, 255, 0.4)' }}>•</span>
-              <span>MODULAR SOLUTIONS</span>
+              <Link to="/services/modular-furniture/" style={{ color: 'var(--color-gold)', textDecoration: 'none' }}>MODULAR SOLUTIONS</Link>
               <span style={{ color: 'rgba(255, 255, 255, 0.4)' }}>•</span>
-              <span>TURNKEY PROJECTS</span>
+              <Link to="/services/turnkey-interior-solutions/" style={{ color: 'var(--color-gold)', textDecoration: 'none' }}>TURNKEY PROJECTS</Link>
             </div>
 
             {/* Huge Serif Display Heading */}
@@ -268,7 +278,7 @@ export const HomePage = () => {
 
             {/* Action Buttons */}
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '16px' }}>
-              <Link to="/projects" className="btn-primary" style={{ padding: '12px 28px' }}>
+              <Link to="/projects/" className="btn-primary" style={{ padding: '12px 28px' }}>
                 <span>Explore Our Work</span>
                 <ArrowRight size={16} />
               </Link>
@@ -294,6 +304,18 @@ export const HomePage = () => {
                 </div>
                 <span>Watch Video</span>
               </button>
+            </div>
+
+            {/* Popular Guides Contextual Strip */}
+            <div style={{ marginTop: '24px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '10px', fontSize: '0.78rem', color: '#9CA3AF' }}>
+              <span style={{ color: 'var(--color-gold)', fontWeight: 600, letterSpacing: '0.05em' }}>POPULAR:</span>
+              <Link to="/blog/2bhk-interior-design-cost-in-bangalore/" style={{ color: '#E5E7EB', textDecoration: 'underline', textUnderlineOffset: '3px' }}>2 BHK Cost Guide</Link>
+              <span style={{ color: 'rgba(255, 255, 255, 0.2)' }}>•</span>
+              <Link to="/blog/3bhk-interior-design-cost-in-bangalore/" style={{ color: '#E5E7EB', textDecoration: 'underline', textUnderlineOffset: '3px' }}>3 BHK Cost Guide</Link>
+              <span style={{ color: 'rgba(255, 255, 255, 0.2)' }}>•</span>
+              <Link to="/services/modular-kitchen/" style={{ color: '#E5E7EB', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Modular Kitchens</Link>
+              <span style={{ color: 'rgba(255, 255, 255, 0.2)' }}>•</span>
+              <Link to="/furniture-manufacturer/" style={{ color: '#E5E7EB', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Bangalore Workshop</Link>
             </div>
           </div>
 
@@ -436,14 +458,17 @@ export const HomePage = () => {
             className="category-nav-ribbon"
           >
             {[
-              { title: 'Residential Interiors', icon: Home, link: '/services/residential-interiors' },
-              { title: 'Commercial Spaces', icon: Building2, link: '/services/commercial-interiors' },
-              { title: 'Office Interiors', icon: Briefcase, link: '/services/office-interiors' },
-              { title: 'Retail & Hospitality', icon: Store, link: '/services/retail-interiors' },
-              { title: 'Modular Furniture', icon: Armchair, link: '/services/modular-furniture' },
-              { title: 'False Ceiling & Lighting', icon: Lightbulb, link: '/services/false-ceiling' },
-              { title: 'Wall Décor & Panels', icon: PanelsTopLeft, link: '/services/wall-decor-panels' },
-              { title: 'Custom Furniture Solutions', icon: Sofa, link: '/services/custom-furniture' }
+              { title: 'Residential Interiors', icon: Home, link: '/services/residential-interiors/' },
+              { title: 'Modular Kitchens', icon: Utensils, link: '/services/modular-kitchen/' },
+              { title: 'Wardrobe Systems', icon: Layers, link: '/services/wardrobe-design/' },
+              { title: 'Luxury Villa Interiors', icon: Crown, link: '/services/luxury-villa-interiors/' },
+              { title: 'Corporate Offices', icon: Briefcase, link: '/services/office-interiors/' },
+              { title: 'Commercial Spaces', icon: Building2, link: '/services/commercial-interiors/' },
+              { title: 'Retail & Showrooms', icon: Store, link: '/services/retail-interiors/' },
+              { title: 'Modular Furniture', icon: Armchair, link: '/services/modular-furniture/' },
+              { title: 'False Ceiling & Lighting', icon: Lightbulb, link: '/services/false-ceiling/' },
+              { title: 'Wall Décor & Panels', icon: PanelsTopLeft, link: '/services/wall-decor-panels/' },
+              { title: 'Custom Furniture', icon: Sofa, link: '/services/custom-furniture/' }
             ].map((cat, idx) => {
               const IconComp = cat.icon;
               return (
@@ -576,7 +601,7 @@ export const HomePage = () => {
             {/* View All Projects Link & Nav Buttons */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
               <Link
-                to="/projects"
+                to="/projects/"
                 style={{
                   fontSize: '0.85rem',
                   fontWeight: 600,
@@ -617,7 +642,7 @@ export const HomePage = () => {
             {filteredProjects.map((project) => (
               <div
                 key={project.id}
-                onClick={() => navigate(`/projects/${project.slug}`)}
+                onClick={() => navigate(`/projects/${project.slug}/`)}
                 className="latest-work-card group"
               >
                 <img
@@ -667,7 +692,33 @@ export const HomePage = () => {
                     >
                       {project.title}
                     </h3>
-                    <p style={{ fontSize: '0.82rem', color: '#9CA3AF' }}>{project.location}</p>
+                    <p style={{ fontSize: '0.82rem', color: '#9CA3AF', margin: 0 }}>
+                      {(() => {
+                        const loc = project.location || '';
+                        let target = null;
+                        if (loc.includes('Whitefield')) target = { url: '/locations/whitefield/', label: 'Whitefield' };
+                        else if (loc.includes('Manyata')) target = { url: '/locations/nagavara/', label: 'Manyata Tech Park' };
+                        else if (loc.includes('Bellandur')) target = { url: '/locations/bellandur/', label: 'Bellandur' };
+                        else if (loc.includes('Indiranagar')) target = { url: '/locations/indiranagar/', label: 'Indiranagar' };
+                        else if (loc.includes('Koramangala')) target = { url: '/locations/koramangala/', label: 'Koramangala' };
+                        else if (loc.includes('HSR')) target = { url: '/locations/hsr-layout/', label: 'HSR Layout' };
+
+                        return target ? (
+                          <span>
+                            <Link
+                              to={target.url}
+                              onClick={(e) => e.stopPropagation()}
+                              style={{ color: 'var(--color-gold-light)', textDecoration: 'underline', textUnderlineOffset: '2px', fontWeight: 500 }}
+                            >
+                              {target.label}
+                            </Link>
+                            {loc.replace(target.label, '')}
+                          </span>
+                        ) : (
+                          loc
+                        );
+                      })()}
+                    </p>
                   </div>
 
                   {/* Circular Arrow Button */}
@@ -697,9 +748,10 @@ export const HomePage = () => {
             <Link to="/services/commercial-interiors/" style={{ color: '#765A35', fontWeight: 600 }}>Commercial interiors <ArrowRight size={14} /></Link>
             <Link to="/services/office-interiors/" style={{ color: '#765A35', fontWeight: 600 }}>Office interiors <ArrowRight size={14} /></Link>
             <Link to="/services/turnkey-interior-solutions/" style={{ color: '#765A35', fontWeight: 600 }}>Turnkey interiors <ArrowRight size={14} /></Link>
+            <Link to="/services/luxury-villa-interiors/" style={{ color: '#765A35', fontWeight: 600 }}>Luxury villa interiors <ArrowRight size={14} /></Link>
           </div>
           <p style={{ maxWidth: '820px', color: '#4B5563', lineHeight: 1.75 }}>
-            Compare estimates using the same written scope, including inclusions, exclusions, materials, installation and taxes. <Link to="/blog/interior-design-cost-in-bangalore-guide/" style={{ color: '#765A35', fontWeight: 600 }}>Read the Bangalore cost-planning guide</Link>, <Link to="/projects/" style={{ color: '#765A35', fontWeight: 600 }}>browse project examples</Link>, or <Link to="/contact/" style={{ color: '#765A35', fontWeight: 600 }}>contact IDC</Link> to discuss your requirements.
+            Compare estimates using the same written scope, including inclusions, exclusions, materials, installation and taxes. Explore our <Link to="/blog/2bhk-interior-design-cost-in-bangalore/" style={{ color: '#765A35', fontWeight: 600 }}>2 BHK flat cost guide</Link>, <Link to="/blog/3bhk-interior-design-cost-in-bangalore/" style={{ color: '#765A35', fontWeight: 600 }}>3 BHK apartment cost breakdown</Link>, or the overarching <Link to="/blog/interior-design-cost-in-bangalore-guide/" style={{ color: '#765A35', fontWeight: 600 }}>Bangalore cost-planning guide</Link>. You can also <Link to="/projects/" style={{ color: '#765A35', fontWeight: 600 }}>browse project examples</Link> or <Link to="/contact/" style={{ color: '#765A35', fontWeight: 600 }}>contact IDC</Link> to discuss your requirements.
           </p>
         </div>
       </section>
@@ -790,7 +842,7 @@ export const HomePage = () => {
                 For A Better Tomorrow
               </h2>
               <p style={{ fontSize: '0.92rem', color: '#4B5563', lineHeight: 1.7, marginBottom: '32px' }}>
-                Indian Decor Company (IDC) is a full-service interior design and execution company delivering innovative, stylish and functional spaces for residential, commercial and hospitality projects. Based in Bangalore, we merge architectural planning with bespoke in-house furniture manufacturing.
+                Indian Decor Company (IDC) is a <Link to="/services/turnkey-interior-solutions/" style={{ color: '#1F2937', fontWeight: 600, textDecoration: 'underline' }}>full-service interior design and execution company</Link> delivering innovative, stylish and functional spaces for residential, commercial and hospitality projects. Based in Bangalore, we merge architectural planning with <Link to="/furniture-manufacturer/" style={{ color: '#1F2937', fontWeight: 600, textDecoration: 'underline' }}>bespoke in-house furniture manufacturing</Link> and certified <Link to="/materials/" style={{ color: '#1F2937', fontWeight: 600, textDecoration: 'underline' }}>IS:710 &amp; BWR material standards</Link>.
               </p>
 
               {/* 4 Feature Points in 2x2 Grid */}
@@ -803,12 +855,12 @@ export const HomePage = () => {
                 }}
               >
                 {[
-                  'End-to-End Project Execution',
-                  'Premium Quality Materials',
-                  'Customized Design Solutions',
-                  'On-Time Delivery'
+                  { text: 'End-to-End Project Execution', link: '/services/turnkey-interior-solutions/' },
+                  { text: 'Premium Quality Materials', link: '/materials/' },
+                  { text: 'Customized Design Solutions', link: '/services/custom-furniture/' },
+                  { text: 'On-Time Turnkey Delivery', link: '/services/modular-furniture/' }
                 ].map((feat, idx) => (
-                  <div key={idx} style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                  <Link key={idx} to={feat.link} style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
                     <div
                       style={{
                         width: '28px',
@@ -824,13 +876,13 @@ export const HomePage = () => {
                     >
                       <CheckCircle2 size={16} />
                     </div>
-                    <span style={{ fontSize: '0.85rem', fontWeight: 600, color: '#1F2937' }}>{feat}</span>
-                  </div>
+                    <span style={{ fontSize: '0.85rem', fontWeight: 600, color: '#1F2937' }}>{feat.text}</span>
+                  </Link>
                 ))}
               </div>
 
               <Link
-                to="/about"
+                to="/about/"
                 className="btn-primary"
                 style={{
                   backgroundColor: '#121418',
@@ -899,7 +951,7 @@ export const HomePage = () => {
                 A simple and transparent process to bring your dream space to life.
               </p>
               <Link
-                to="/services"
+                to="/services/turnkey-interior-solutions/"
                 style={{
                   fontSize: '0.85rem',
                   fontWeight: 600,
@@ -910,7 +962,7 @@ export const HomePage = () => {
                   gap: '6px'
                 }}
               >
-                <span>How We Work</span>
+                <span>How We Work (Turnkey Process)</span>
                 <ArrowRight size={14} />
               </Link>
             </div>
@@ -935,13 +987,13 @@ export const HomePage = () => {
                 }}
               >
                 {[
-                  { step: '01', title: 'Consultation', desc: 'Understand your requirements' },
-                  { step: '02', title: 'Design & Planning', desc: 'Detailed space planning' },
-                  { step: '03', title: 'Material Selection', desc: 'Curate the best options' },
-                  { step: '04', title: 'Execution', desc: 'Skilled team at work' },
-                  { step: '05', title: 'Handover', desc: 'Your dream space ready' }
+                  { step: '01', title: 'Consultation', desc: 'Understand your requirements', link: '/contact/' },
+                  { step: '02', title: 'Design & Planning', desc: 'Detailed 2D & 3D space planning', link: '/services/residential-interiors/' },
+                  { step: '03', title: 'Material Selection', desc: 'Curate IS:710 ply & finishes', link: '/materials/' },
+                  { step: '04', title: 'Execution', desc: 'Precision CNC factory joinery', link: '/furniture-manufacturer/' },
+                  { step: '05', title: 'Handover', desc: 'Turnkey handover with 10-yr warranty', link: '/services/turnkey-interior-solutions/' }
                 ].map((item, idx) => (
-                  <div key={idx} style={{ textAlign: 'center' }}>
+                  <Link key={idx} to={item.link} style={{ textAlign: 'center', textDecoration: 'none', color: 'inherit', display: 'block' }}>
                     {/* Circle Step Number */}
                     <div
                       style={{
@@ -957,7 +1009,8 @@ export const HomePage = () => {
                         fontFamily: 'var(--font-serif)',
                         fontSize: '1rem',
                         fontWeight: 700,
-                        color: '#111827'
+                        color: '#111827',
+                        transition: 'var(--transition-fast)'
                       }}
                     >
                       {item.step}
@@ -968,7 +1021,7 @@ export const HomePage = () => {
                     <p style={{ fontSize: '0.72rem', color: '#6B7280', lineHeight: 1.4 }}>
                       {item.desc}
                     </p>
-                  </div>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -1017,10 +1070,10 @@ export const HomePage = () => {
                 Transforming Spaces
               </h2>
               <p style={{ fontSize: '0.92rem', color: '#4B5563', lineHeight: 1.65, marginBottom: '28px' }}>
-                See how we convert ordinary spaces into extraordinary experiences. Explore the dramatic transformation from bare concrete shells into fully curated, turnkey architectural sanctuaries.
+                See how we convert ordinary spaces into extraordinary experiences. Explore dramatic transformations from bare concrete shells into fully curated, <Link to="/services/turnkey-interior-solutions/" style={{ color: '#111827', fontWeight: 600, textDecoration: 'underline' }}>turnkey architectural sanctuaries</Link> and complete <Link to="/services/home-renovation/" style={{ color: '#111827', fontWeight: 600, textDecoration: 'underline' }}>home renovations</Link>.
               </p>
               <Link
-                to="/projects"
+                to="/projects/"
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -1182,6 +1235,13 @@ export const HomePage = () => {
                         {t.author}
                       </h4>
                       <span style={{ fontSize: '0.74rem', color: '#6B7280' }}>{t.role}</span>
+                      {t.serviceLink && (
+                        <div style={{ marginTop: '3px' }}>
+                          <Link to={t.serviceLink} style={{ fontSize: '0.72rem', color: 'var(--color-gold-dark)', textDecoration: 'none', fontWeight: 600 }}>
+                            {t.serviceLabel} &rarr;
+                          </Link>
+                        </div>
+                      )}
                     </div>
                   </div>
 
@@ -1743,9 +1803,19 @@ export const HomePage = () => {
               >
                 Let's Create Your Dream Space Together
               </h2>
-              <p style={{ fontSize: '0.92rem', color: '#D1D5DB' }}>
+              <p style={{ fontSize: '0.92rem', color: '#D1D5DB', marginBottom: '14px' }}>
                 Get a free consultation and expert advice for your next project.
               </p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', fontSize: '0.8rem', color: '#9CA3AF' }}>
+                <span style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Quick Research:</span>
+                <Link to="/blog/2bhk-interior-design-cost-in-bangalore/" style={{ color: '#E5E7EB', textDecoration: 'underline' }}>2 BHK Costs</Link>
+                <span>•</span>
+                <Link to="/blog/3bhk-interior-design-cost-in-bangalore/" style={{ color: '#E5E7EB', textDecoration: 'underline' }}>3 BHK Costs</Link>
+                <span>•</span>
+                <Link to="/materials/" style={{ color: '#E5E7EB', textDecoration: 'underline' }}>Material Standards</Link>
+                <span>•</span>
+                <Link to="/locations/" style={{ color: '#E5E7EB', textDecoration: 'underline' }}>13 Bangalore Locations</Link>
+              </div>
             </div>
 
             <button

@@ -44,30 +44,61 @@ routes.push({
     <header>
       <h1>Interior Designers in Bangalore for Homes &amp; Workspaces</h1>
       <p>Explore Indian Decor Company’s interior design services for homes, offices, and commercial spaces in Bangalore, including turnkey interiors, modular solutions, and custom furniture.</p>
+      <p>Popular research guides: <a href="/blog/2bhk-interior-design-cost-in-bangalore/">2 BHK Interior Cost</a> | <a href="/blog/3bhk-interior-design-cost-in-bangalore/">3 BHK Interior Cost</a> | <a href="/services/modular-kitchen/">Modular Kitchens</a> | <a href="/furniture-manufacturer/">Bangalore Workshop</a> | <a href="/materials/">Material Standards</a></p>
     </header>
     <main>
       <section>
         <h2>Our Core Interior Specializations</h2>
         <ul>
-          <li><a href="/services/residential-interiors/">Residential Interior Design & Turnkey Fitouts</a></li>
-          <li><a href="/services/commercial-interiors/">Commercial & Hospitality Interiors</a></li>
-          <li><a href="/services/office-interiors/">Corporate Office & Tech Campus Fitouts</a></li>
-          <li><a href="/services/modular-furniture/">Modular Kitchens & Wardrobe Systems</a></li>
+          <li><a href="/services/residential-interiors/">Residential Interior Design &amp; Turnkey Fitouts</a></li>
+          <li><a href="/services/modular-kitchen/">Precision Modular Kitchens</a></li>
+          <li><a href="/services/wardrobe-design/">Custom Fitted Wardrobes &amp; Walk-In Closets</a></li>
+          <li><a href="/services/luxury-villa-interiors/">Luxury Villa &amp; Penthouse Interiors</a></li>
+          <li><a href="/services/commercial-interiors/">Commercial &amp; Hospitality Interiors</a></li>
+          <li><a href="/services/office-interiors/">Corporate Office &amp; Tech Campus Fitouts</a></li>
+          <li><a href="/services/modular-furniture/">Modular Furniture Systems</a></li>
           <li><a href="/services/custom-furniture/">Custom Furniture Manufacturing</a></li>
+          <li><a href="/services/turnkey-interior-solutions/">Turnkey Interior Execution</a></li>
+          <li><a href="/services/home-renovation/">Complete Home Renovation</a></li>
         </ul>
       </section>
       <section>
         <h2>Explore Interior Projects</h2>
         <p>Review the project examples and service details before deciding what to include in your brief. Project scope, materials, site conditions, and availability are confirmed for each enquiry.</p>
         <ul>
-          ${projectsData.slice(0, 4).map(project => `<li><a href="/projects/${project.slug}/">${project.title}</a> — ${project.location}</li>`).join('')}
+          ${projectsData.slice(0, 6).map(project => {
+            let locHtml = project.location;
+            if (project.location.includes('Whitefield')) locHtml = `<a href="/locations/whitefield/">Whitefield</a>, Bangalore`;
+            else if (project.location.includes('Manyata')) locHtml = `<a href="/locations/nagavara/">Manyata Tech Park</a>, Bangalore`;
+            else if (project.location.includes('Bellandur')) locHtml = `<a href="/locations/bellandur/">Bellandur</a>, Bangalore`;
+            else if (project.location.includes('Indiranagar')) locHtml = `<a href="/locations/indiranagar/">Indiranagar</a>, Bangalore`;
+            else if (project.location.includes('Koramangala')) locHtml = `<a href="/locations/koramangala/">Koramangala</a>, Bangalore`;
+            else if (project.location.includes('HSR')) locHtml = `<a href="/locations/hsr-layout/">HSR Layout</a>, Bangalore`;
+            return `<li><a href="/projects/${project.slug}/">${project.title}</a> — ${locHtml}</li>`;
+          }).join('')}
         </ul>
         <p><a href="/projects/">Browse all interior projects</a></p>
       </section>
       <section>
         <h2>Plan Your Interior Design Scope and Budget</h2>
         <p>List the rooms, work required, preferred finishes, and items you plan to buy separately. Compare estimates against the same written scope, including inclusions, exclusions, materials, installation, and taxes. Final pricing depends on measured site conditions and selected specifications.</p>
-        <p><a href="/blog/interior-design-cost-in-bangalore-guide/">Read the Bangalore interior design cost guide</a> or <a href="/contact/">discuss your project with IDC</a>.</p>
+        <p>Explore detailed cost planning: <a href="/blog/2bhk-interior-design-cost-in-bangalore/">2 BHK flat interior cost guide</a> | <a href="/blog/3bhk-interior-design-cost-in-bangalore/">3 BHK home interior cost guide</a> | <a href="/blog/interior-design-cost-in-bangalore-guide/">Bangalore interior design cost guide</a> | <a href="/contact/">discuss your project with IDC</a>.</p>
+      </section>
+      <section>
+        <h2>Our Transparent 5-Step Process</h2>
+        <p>From architectural space planning to turnkey handover in 45 days:</p>
+        <ol>
+          <li><strong>01 Consultation:</strong> Define room requirements and functional priorities. <a href="/contact/">Schedule a design consultation</a>.</li>
+          <li><strong>02 Design &amp; Planning:</strong> Detailed 2D ergonomic zoning and realistic 3D walkthroughs. Explore <a href="/services/residential-interiors/">residential interior solutions</a>.</li>
+          <li><strong>03 Material Selection:</strong> Transparent BOQ with zero substitutions. Inspect our <a href="/materials/">IS:710 Marine &amp; BWR plywood benchmarks</a>.</li>
+          <li><strong>04 Off-Site Fabrication:</strong> Heavy joinery executed in our <a href="/furniture-manufacturer/">Bangalore furniture workshop</a> using German CNC machinery.</li>
+          <li><strong>05 Turnkey Handover:</strong> Dust-free on-site installation with a 10-year warranty. Learn about our <a href="/services/turnkey-interior-solutions/">turnkey interior solutions</a>.</li>
+        </ol>
+      </section>
+      <section>
+        <h2>Transforming Spaces: Before &amp; After Turnkey Execution</h2>
+        <p>See how Indian Decor Company converts bare concrete apartment shells and dated layouts into curated living spaces. Explore our complete <a href="/services/turnkey-interior-solutions/">turnkey execution</a> and <a href="/services/home-renovation/">home renovation services</a> across Bangalore.</p>
+        <p>Verified client transformations across residential and commercial sectors: <a href="/services/residential-interiors/">Residential Homes</a> | <a href="/services/office-interiors/">Office Interiors</a> | <a href="/services/retail-interiors/">Commercial Showrooms</a>.</p>
       </section>
             <section>
         <h2>Why Choose Indian Decor Company: Direct-to-Craft vs Conventional Interior Firms</h2>
