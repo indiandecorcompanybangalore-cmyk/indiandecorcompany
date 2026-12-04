@@ -92,6 +92,14 @@ export const bangaloreLocations = [
     ],
     highlightProjectSlug: null,
     nearbyProjectSlugs: ["executive-residence-bellandur-bangalore"],
+    localCta: {
+      eyebrow: "SARJAPUR ROAD CONSULTATION",
+      heading: "Planning interiors for a Sarjapur Road apartment or villa?",
+      text: "Share your floor plan, possession date and budget range. IDC will review your brief, confirm whether the scope and an on-site visit fit your property, and outline next steps before any design work begins.",
+      points: ["Floor-plan and scope review", "Budget and material discussion", "Site-visit availability confirmed for your community"],
+      buttonLabel: "Book a Sarjapur Road Consultation",
+      whatsappText: "Hi IDC Team, I have a property on Sarjapur Road and would like a consultation for interiors."
+    },
     nearbyProjectNote: "IDC does not currently publish a completed project located on Sarjapur Road. The closest published example is a 3 BHK residence in neighbouring Bellandur, shown here for reference only.",
     planningGuide: [
       { heading: "New apartment handovers on Sarjapur Road", text: "Much of the Sarjapur Road corridor is made up of newer high-rise apartments and gated villa communities. If you are waiting for possession, you can start with the builder floor plan, then confirm every dimension after handover before any modular unit goes into production.", links: [{ label: "2 BHK interior cost guide", href: "/blog/2bhk-interior-design-cost-in-bangalore/" }, { label: "3 BHK interior cost guide", href: "/blog/3bhk-interior-design-cost-in-bangalore/" }] },

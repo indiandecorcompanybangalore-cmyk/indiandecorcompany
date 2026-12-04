@@ -596,6 +596,12 @@ for (const loc of bangaloreLocations) {
         <p>${loc.description}</p>
       </header>
       <main>
+        ${loc.localCta ? `<section aria-labelledby="local-cta-heading">
+          <h2 id="local-cta-heading">${loc.localCta.heading}</h2>
+          <p>${loc.localCta.text}</p>
+          <ul>${loc.localCta.points.map(pt => `<li>${pt}</li>`).join('')}</ul>
+          <p><a href="/contact/">${loc.localCta.buttonLabel}</a> | <a href="https://wa.me/918050551406?text=${encodeURIComponent(loc.localCta.whatsappText)}">WhatsApp or call 080505 51406</a></p>
+        </section>` : ''}
         <section>
           <h2>Planning an interior project in ${loc.name}</h2>
           <p>Service coverage does not mean IDC has a studio or branch in this neighbourhood. Project fit, property access, and site-visit availability are confirmed individually.</p>

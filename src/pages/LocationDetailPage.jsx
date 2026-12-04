@@ -55,6 +55,33 @@ export const LocationDetailPage = () => {
         </div>
       </section>
 
+      {location.localCta && (
+        <section aria-labelledby="local-cta-heading" style={{ backgroundColor: '#15161A', borderTop: '1px solid rgba(197,160,89,0.35)', borderBottom: '1px solid rgba(197,160,89,0.35)', padding: '44px 0' }}>
+          <div className="container-custom" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '28px' }}>
+            <div style={{ flex: '1 1 460px' }}>
+              <span style={{ fontSize: '0.72rem', color: 'var(--color-gold)', letterSpacing: '0.15em', textTransform: 'uppercase', fontWeight: 700 }}>{location.localCta.eyebrow}</span>
+              <h2 id="local-cta-heading" style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(1.5rem, 2.6vw, 2.1rem)', color: '#FFFFFF', margin: '8px 0 12px 0', fontWeight: 600 }}>{location.localCta.heading}</h2>
+              <p style={{ fontSize: '0.95rem', color: '#D1D5DB', lineHeight: 1.6, maxWidth: '640px', marginBottom: '14px' }}>{location.localCta.text}</p>
+              <ul style={{ display: 'flex', flexWrap: 'wrap', gap: '10px 22px', listStyle: 'none', padding: 0, margin: 0 }}>
+                {location.localCta.points.map((pt) => (
+                  <li key={pt} style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.85rem', color: '#E5E7EB' }}>
+                    <CheckCircle2 size={15} color="var(--color-gold)" /> {pt}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', flex: '0 1 300px', minWidth: '260px' }}>
+              <button onClick={() => openConsultation(`Site Consultation in ${location.name}`)} className="btn-gold" style={{ padding: '14px 20px', fontSize: '0.95rem' }}>
+                {location.localCta.buttonLabel}
+              </button>
+              <a href={`https://wa.me/918050551406?text=${encodeURIComponent(location.localCta.whatsappText)}`} target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '12px 20px', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.25)', color: '#FFFFFF', fontSize: '0.9rem', textDecoration: 'none' }}>
+                <Phone size={15} color="#25D366" /> WhatsApp or call 080505 51406
+              </a>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* =========================================================================
           SECTION 2: CONTENT GRID (CRISP LUXURY LIGHT AESTHETIC)
           ========================================================================= */}
