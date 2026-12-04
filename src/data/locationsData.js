@@ -92,6 +92,12 @@ export const bangaloreLocations = [
     ],
     highlightProjectSlug: null,
     nearbyProjectSlugs: ["executive-residence-bellandur-bangalore"],
+    localServices: [
+      { title: "Possession-ready modular kitchens", href: "/services/modular-kitchen/", text: "New Sarjapur Road towers usually hand over with a bare or builder-standard kitchen. Plan cabinet runs, appliance housings, chimney ducting and utility-area storage against the measured site, not just the brochure plan." },
+      { title: "Villa and row-house interiors", href: "/services/luxury-villa-interiors/", text: "Gated villa communities along the corridor need staircase, double-height living and multi-level lighting decisions, plus planning for each floor's storage and family use." },
+      { title: "Full-home wardrobes and storage", href: "/services/wardrobe-design/", text: "Families moving into 3 BHK flats often want loft storage, sliding wardrobes for compact bedrooms and a shoe and utility unit at the entrance planned together as one storage scheme." },
+      { title: "Turnkey move-in packages", href: "/services/turnkey-interior-solutions/", text: "If you are relocating for work and want one point of contact, a turnkey scope can cover design, production, installation and handover cleaning for an agreed list of rooms." }
+    ],
     localCta: {
       eyebrow: "SARJAPUR ROAD CONSULTATION",
       heading: "Planning interiors for a Sarjapur Road apartment or villa?",
@@ -111,6 +117,7 @@ export const bangaloreLocations = [
     localExpertise: "A Sarjapur Road project brief can be made more practical by recording handover dates, room use, work-from-home needs, and building access conditions. These details help the team assess an appropriate scope before committing to a schedule.",
     faqs: [
       { question: "Can IDC plan interiors for a new apartment on Sarjapur Road?", answer: "IDC can review new-apartment requirements in its Bangalore service area. Share the floor plan, expected handover date, and preferred scope so feasibility and site availability can be confirmed." },
+      { question: "Do you design interiors for villas in Sarjapur Road gated communities?", answer: "Villa and row-house interiors can be reviewed as part of IDC\u2019s Bangalore residential service. Share the floor plans for each level, community guidelines and the rooms in scope so feasibility can be confirmed." },
       { question: "When should I start interior planning after booking a home?", answer: "You can begin discussing requirements using the floor plan, but verify dimensions and site conditions after access is available. Avoid treating preliminary drawings as final measurements." },
       { question: "Do you have completed projects on Sarjapur Road?", answer: "IDC does not currently publish a completed Sarjapur Road project on this website. You can review published projects, including a 3 BHK residence in neighbouring Bellandur, and ask the team for relevant references during your consultation." },
       { question: "Are site visits guaranteed in this area?", answer: "No. Site visits depend on project fit, schedule, and access permissions. Contact IDC to confirm availability for your property." }
@@ -131,6 +138,12 @@ export const bangaloreLocations = [
       "Check building rules for contractor entry, service-lift slots, deliveries, and work hours before agreeing an installation sequence."
     ],
     highlightProjectSlug: "executive-residence-bellandur-bangalore",
+    localServices: [
+      { title: "Work-from-home study and guest rooms", href: "/services/residential-interiors/", text: "Many Bellandur flats sit close to the Outer Ring Road tech parks. A dual-use study that works as a guest room needs a fold-away bed or sofa-cum-bed, cable management, task lighting and acoustic soft furnishing." },
+      { title: "Kitchen upgrades in existing flats", href: "/services/modular-kitchen/", text: "Older Bellandur apartments often need a kitchen replacement rather than a new install. Survey existing plumbing, gas and electrical points first so the new layout avoids unnecessary breaking." },
+      { title: "Renovation of lived-in apartments", href: "/services/home-renovation/", text: "For an occupied home, phase the work room by room, protect furniture and floors, and agree daily work hours with the association before demolition starts." },
+      { title: "Ceilings and lighting refresh", href: "/services/false-ceiling/", text: "A false ceiling with cove and task lighting can update a living room without changing the layout. Coordinate it with AC drain lines and existing light points." }
+    ],
     planningGuide: [
       { heading: "3 BHK apartments used for hybrid work", text: "Many Bellandur homes double as workplaces for people working along the Outer Ring Road. Decide early which room hosts a desk, how calls stay private, and where power and data points need to go.", links: [{ label: "3 BHK interior cost guide", href: "/blog/3bhk-interior-design-cost-in-bangalore/" }, { label: "Residential interiors", href: "/services/residential-interiors/" }] },
       { heading: "Compact 2 BHK layouts", text: "In smaller apartments, plan furniture sizes, door swings and storage together so circulation stays clear.", links: [{ label: "2 BHK interior cost guide", href: "/blog/2bhk-interior-design-cost-in-bangalore/" }, { label: "Wardrobe design", href: "/services/wardrobe-design/" }] },
@@ -142,6 +155,7 @@ export const bangaloreLocations = [
       { question: "Does IDC handle apartment interiors in Bellandur?", answer: "Bellandur is part of the Bangalore service coverage described by IDC. The team can confirm project fit and availability after reviewing your property, scope, and timeline." },
       { question: "Have you completed an apartment project in Bellandur?", answer: "Yes. The Executive 3 BHK Residence on this website is a turnkey Bellandur apartment project covering a modular kitchen, custom wardrobes and false ceilings. Open the project page for its scope, timeline and materials." },
       { question: "What information helps with an initial estimate?", answer: "A floor plan, approximate area, room list, required services, material preferences, and target timeline help with an initial discussion. Final pricing follows measurements and a defined specification." },
+      { question: "Can you renovate an apartment we are still living in?", answer: "A lived-in renovation can be phased room by room with protection for furniture and floors. Share your household routine and association work hours so a practical sequence can be discussed." },
       { question: "Can work be planned around apartment association rules?", answer: "Yes. Share the applicable access, work-hour, and delivery rules early so the schedule and execution plan can account for them." }
     ]
   },
@@ -150,7 +164,7 @@ export const bangaloreLocations = [
     slug: "electronic-city",
     name: "Electronic City, Bangalore",
     metaTitle: "Interior Designers in Electronic City, Bangalore | IDC",
-    metaDescription: "Residential interior design consultations for Electronic City, Bangalore by Indian Decor Company. Turnkey fitouts, modular storage, and site planning.",
+    metaDescription: "Interior designers for Electronic City flats: modular kitchens, wardrobes, rental-ready and budget 2 BHK interiors, and cost planning. Book a consultation with IDC.",
     headline: "Home Interior Design Services in Electronic City, Bengaluru",
     heroImage: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
     description: "Indian Decor Company provides residential interior design consultations for Electronic City, Bengaluru. Project scope, site access, scheduling, and costs are confirmed based on the individual property.",
@@ -160,10 +174,31 @@ export const bangaloreLocations = [
       "Coordinate site work with possession dates, building access rules, and delivery arrangements."
     ],
     highlightProjectSlug: null,
+    localServices: [
+      { title: "Rental-ready interiors for investment flats", href: "/services/modular-furniture/", text: "If you plan to rent an Electronic City flat to working professionals, focus on durable laminates, a functional modular kitchen, wardrobes in every bedroom and easy-to-replace fittings rather than delicate finishes." },
+      { title: "Budget-conscious 2 BHK packages", href: "/blog/2bhk-interior-design-cost-in-bangalore/", text: "First homes in Electronic City are often 2 BHK apartments. Prioritise the kitchen, wardrobes and TV unit first, and phase décor, lighting and loose furniture later if the budget is tight." },
+      { title: "Modular kitchens and wardrobes", href: "/services/modular-kitchen/", text: "Measure after handover, confirm builder-fitted counters and plumbing points, and choose moisture-resistant boards for sink and utility areas." },
+      { title: "Home office corners", href: "/services/custom-furniture/", text: "For homes close to the Electronic City tech campuses, a compact custom desk with storage in the bedroom or living area can replace a dedicated study room." }
+    ],
+    localCta: {
+      eyebrow: "ELECTRONIC CITY CONSULTATION",
+      heading: "Furnishing a new or rental flat in Electronic City?",
+      text: "Share your floor plan, handover status and whether the home is for your family or for renting out. IDC will review the brief, confirm whether the scope and an on-site visit fit your property, and suggest where to prioritise spend.",
+      points: ["Floor-plan and scope review", "Own-use vs rental priorities", "Site-visit availability confirmed for your building"],
+      buttonLabel: "Book an Electronic City Consultation",
+      whatsappText: "Hi IDC Team, I have a flat in Electronic City and would like a consultation for interiors."
+    },
+    planningGuide: [
+      { heading: "New handovers around Electronic City Phase 1 and Phase 2", text: "Many apartment projects around Electronic City and Hosur Road hand over with builder-fitted bathrooms and a basic kitchen counter. Record what is already installed and confirm final measurements before ordering any modular unit.", links: [{ label: "2 BHK interior cost guide", href: "/blog/2bhk-interior-design-cost-in-bangalore/" }, { label: "3 BHK interior cost guide", href: "/blog/3bhk-interior-design-cost-in-bangalore/" }] },
+      { heading: "Own-use vs rental flats", text: "A home for your own family can carry personal finishes and décor. A flat for renting usually benefits from neutral colours, hard-wearing surfaces and standard hardware that is easy to repair between tenants.", links: [{ label: "Modular furniture", href: "/services/modular-furniture/" }, { label: "Wardrobe design", href: "/services/wardrobe-design/" }] },
+      { heading: "Phasing work to fit the budget", text: "Split the scope into essentials (kitchen, wardrobes, basic lighting) and later additions (false ceiling, wall panels, décor). Ask for both phases to be quoted separately against the same written scope.", links: [{ label: "Bangalore interior cost guide", href: "/blog/interior-design-cost-in-bangalore-guide/" }, { label: "False ceiling & lighting", href: "/services/false-ceiling/" }] }
+    ],
+    nearbyLocationSlugs: ["hsr-layout", "jp-nagar", "bellandur", "sarjapur-road", "koramangala"],
     localExpertise: "Electronic City homeowners can make planning more efficient by sharing the current floor plan, handover status, and the rooms that matter most. IDC can then assess the design brief and confirm whether the site's timing and access fit the proposed scope.",
     faqs: [
       { question: "Is Electronic City within IDC's interior design service area?", answer: "IDC describes its service coverage as Bangalore-wide, including Electronic City. Please share your property details to confirm project availability and site-visit options." },
       { question: "Can you provide a turnkey interior estimate?", answer: "An initial range may be discussed from the plan and requirements. A reliable final estimate needs verified measurements, selected materials, and a defined scope." },
+      { question: "What should I prioritise when furnishing a flat to rent out?", answer: "Focus on a working kitchen, wardrobes in each bedroom, good lighting and durable, easy-to-clean finishes. Keep décor neutral so the flat suits a wide range of tenants." },
       { question: "What should I check with my apartment management?", answer: "Confirm contractor documentation, work timings, lift booking, delivery access, and rules for modifications before execution is scheduled." }
     ]
   },

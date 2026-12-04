@@ -166,6 +166,27 @@ export const LocationDetailPage = () => {
                 </div>
               )}
 
+              {/* Local Service Focus */}
+              {location.localServices?.length > 0 && (
+                <div style={{ marginBottom: '48px' }}>
+                  <span style={{ fontSize: '0.72rem', color: 'var(--color-gold)', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 700 }}>
+                    SERVICES FOR {location.name.split(',')[0].toUpperCase()} HOMES
+                  </span>
+                  <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.6rem', color: '#111827', margin: '6px 0 18px 0', fontWeight: 600 }}>
+                    Interior Services Suited to {location.name.split(',')[0]}
+                  </h3>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '16px' }}>
+                    {location.localServices.map((svc) => (
+                      <Link key={svc.title} to={svc.href} style={{ display: 'block', backgroundColor: '#F9FAFB', border: '1px solid #E5E7EB', borderRadius: '12px', padding: '20px 22px', textDecoration: 'none' }}>
+                        <h4 style={{ fontSize: '1rem', color: '#111827', fontWeight: 600, marginBottom: '8px' }}>{svc.title}</h4>
+                        <p style={{ fontSize: '0.88rem', color: '#4B5563', lineHeight: 1.65, marginBottom: '10px' }}>{svc.text}</p>
+                        <span style={{ fontSize: '0.84rem', color: '#765A35', fontWeight: 600 }}>Learn more &rarr;</span>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* Nearby Projects (outside this locality) */}
               {nearbyProjects.length > 0 && (
                 <div style={{ marginBottom: '48px' }}>

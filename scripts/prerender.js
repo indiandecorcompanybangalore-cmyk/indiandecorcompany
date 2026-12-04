@@ -620,6 +620,10 @@ for (const loc of bangaloreLocations) {
           <h2>Planning Interiors in ${loc.name.split(',')[0]}</h2>
           ${loc.planningGuide.map(g => `<h3>${g.heading}</h3><p>${g.text}</p><p>${(g.links || []).map(l => `<a href="${l.href}">${l.label}</a>`).join(' | ')}</p>`).join('')}
         </section>` : ''}
+        ${loc.localServices?.length ? `<section>
+          <h2>Interior Services Suited to ${loc.name.split(',')[0]}</h2>
+          ${loc.localServices.map(svc => `<h3><a href="${svc.href}">${svc.title}</a></h3><p>${svc.text}</p>`).join('')}
+        </section>` : ''}
         ${(() => { const hp = loc.highlightProjectSlug ? projectsData.find(p => p.slug === loc.highlightProjectSlug) : null; return hp ? `<section>
           <h2>Related IDC Project in ${loc.name.split(',')[0]}</h2>
           <p><a href="/projects/${hp.slug}/">${hp.title}</a> — ${hp.location}, ${hp.area}${hp.timeline ? `, ${hp.timeline}` : ''}. Scope: ${hp.scope}.</p>
