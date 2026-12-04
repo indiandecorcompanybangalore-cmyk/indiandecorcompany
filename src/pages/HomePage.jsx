@@ -462,6 +462,7 @@ export const HomePage = () => {
               { title: 'Modular Kitchens', icon: Utensils, link: '/services/modular-kitchen/' },
               { title: 'Wardrobe Systems', icon: Layers, link: '/services/wardrobe-design/' },
               { title: 'Luxury Villa Interiors', icon: Crown, link: '/services/luxury-villa-interiors/' },
+              { title: 'Modern Indian Interiors', icon: Sparkles, link: '/services/modern-indian-interior-design/' },
               { title: 'Corporate Offices', icon: Briefcase, link: '/services/office-interiors/' },
               { title: 'Commercial Spaces', icon: Building2, link: '/services/commercial-interiors/' },
               { title: 'Retail & Showrooms', icon: Store, link: '/services/retail-interiors/' },

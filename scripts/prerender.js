@@ -54,6 +54,7 @@ routes.push({
           <li><a href="/services/modular-kitchen/">Precision Modular Kitchens</a></li>
           <li><a href="/services/wardrobe-design/">Custom Fitted Wardrobes &amp; Walk-In Closets</a></li>
           <li><a href="/services/luxury-villa-interiors/">Luxury Villa &amp; Penthouse Interiors</a></li>
+          <li><a href="/services/modern-indian-interior-design/">Modern Indian &amp; Indian Contemporary Interior Design</a></li>
           <li><a href="/services/commercial-interiors/">Commercial &amp; Hospitality Interiors</a></li>
           <li><a href="/services/office-interiors/">Corporate Office &amp; Tech Campus Fitouts</a></li>
           <li><a href="/services/modular-furniture/">Modular Furniture Systems</a></li>
@@ -481,6 +482,10 @@ for (const service of servicesData) {
             ${(service.scope || []).map(d => `<li>${d}</li>`).join('')}
           </ul>
         </section>
+        ${service.designGuide?.length ? `<section>
+          <h2>Planning ${service.title} for Your Home</h2>
+          ${service.designGuide.map(g => `<h3>${g.heading}</h3><p>${g.text}</p><p>${(g.links || []).map(l => `<a href="${l.href}">${l.label}</a>`).join(' | ')}</p>`).join('')}
+        </section>` : ''}
         <section>
           <h2>Our Execution Process in Bangalore</h2>
           <ol>

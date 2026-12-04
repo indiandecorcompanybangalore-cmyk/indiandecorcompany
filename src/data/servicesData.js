@@ -80,6 +80,87 @@ export const servicesData = [
     ]
   },
   {
+    id: "modern-indian-interior-design",
+    slug: "modern-indian-interior-design",
+    metaTitle: "Modern Indian Interior Design in Bangalore | IDC",
+    metaDescription: "Modern Indian & Indian contemporary interior design for Bangalore homes: living rooms, pooja units, jaali, cane, brass and stone. Book a consultation with IDC.",
+    title: "Modern Indian Interior Design",
+    shortDesc: "Modern Indian and Indian contemporary interiors for Bangalore apartments and villas, combining traditional craft, materials and colour with clean, practical layouts.",
+    heroImage: "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1400&q=85",
+    iconName: "Sparkles",
+    featured: false,
+    pricingEstimate: "Quoted per scope",
+    scope: [
+      "Design direction for a modern Indian, Indian contemporary or traditional-inspired home",
+      "Living and dining rooms with Indian materials, textiles and statement pieces",
+      "Pooja units and mandir corners planned for compact apartments",
+      "Jaali screens, cane, brass and solid-wood details used where they suit the room",
+      "Colour, lighting and soft-furnishing plans that keep Indian accents uncluttered",
+      "Custom furniture and modular storage designed to match the overall style"
+    ],
+    overview: "Modern Indian interior design keeps the warmth of Indian craft, colour and materials but uses them with restraint inside a clean, contemporary layout. For Bangalore apartments and villas, IDC plans where traditional elements such as jaali, cane, brass, carved wood or stone will have the most impact, and keeps the rest of the home practical and easy to maintain.",
+    designGuide: [
+      {
+        heading: "What makes an interior “modern Indian”?",
+        text: "A modern Indian interior usually combines a calm, neutral base with a few strong Indian elements: a carved or jaali partition, handloom or block-printed textiles, brass or terracotta accents, cane or rattan furniture, and natural stone or wood. The aim is a home that feels rooted in Indian design without looking heavy or themed.",
+        links: [{ label: "Residential interiors", href: "/services/residential-interiors/" }, { label: "Wall décor and panels", href: "/services/wall-decor-panels/" }]
+      },
+      {
+        heading: "Indian contemporary vs traditional Indian interiors",
+        text: "Traditional Indian interiors lean on ornate carving, dark wood, rich colours and many decorative pieces. Indian contemporary design simplifies this: cleaner furniture lines, lighter wood tones, more open space, and only one or two hero craft pieces per room. Many Bangalore families choose a mix, keeping the pooja room and living room more traditional and the kitchen and bedrooms more contemporary.",
+        links: [{ label: "Latest home interior trends", href: "/blog/latest-trends-modern-home-interiors/" }]
+      },
+      {
+        heading: "Indian style living room ideas",
+        text: "Start with one focal point, such as a jaali or fluted wood TV wall, a brass or cane pendant, or a large handwoven rug. Add low seating or a diwan-style sofa, cushions in handloom or ikat fabrics, and warm layered lighting. Keep decorative objects grouped on one console or shelf rather than spread across the room.",
+        links: [{ label: "Custom furniture", href: "/services/custom-furniture/" }, { label: "False ceiling and lighting", href: "/services/false-ceiling/" }]
+      },
+      {
+        heading: "Pooja units in Bangalore apartments",
+        text: "Most apartments do not have a separate pooja room, so a wall-mounted or floor-standing mandir unit in the living, dining or kitchen area is common. Plan the location early, along with drawer storage for lamps and supplies, a heat-resistant base, ventilation for incense, and a jaali or glass door if the unit faces a busy space.",
+        links: [{ label: "Modular furniture", href: "/services/modular-furniture/" }]
+      },
+      {
+        heading: "Materials and upkeep in Bangalore’s climate",
+        text: "Cane, rattan and solid wood need protection from monsoon humidity and direct sun, so choose suitable finishes and keep them away from wet areas. Brass and copper accents need occasional polishing. In kitchens and bathrooms, use Indian patterns through tiles, laminates or prints rather than delicate natural materials.",
+        links: [{ label: "Materials guide", href: "/materials/" }, { label: "Modular kitchens", href: "/services/modular-kitchen/" }]
+      },
+      {
+        heading: "What affects the cost of a modern Indian interior",
+        text: "Hand-carved woodwork, real brass inlay, natural stone and handloom upholstery cost more than CNC-cut jaali, laminates and printed fabrics. A practical approach is to spend on one or two signature pieces and use cost-effective finishes for storage and secondary rooms. Ask for every option to be quoted against the same written scope.",
+        links: [{ label: "Bangalore interior cost guide", href: "/blog/interior-design-cost-in-bangalore-guide/" }, { label: "2 BHK cost guide", href: "/blog/2bhk-interior-design-cost-in-bangalore/" }, { label: "3 BHK cost guide", href: "/blog/3bhk-interior-design-cost-in-bangalore/" }]
+      }
+    ],
+    process: [
+      { step: "01", title: "Style Brief", desc: "Discuss how traditional or contemporary you want the home to feel, the rooms involved, family needs and budget." },
+      { step: "02", title: "Layout & Concept", desc: "Plan layouts and choose where Indian craft elements, colours and materials will be used." },
+      { step: "03", title: "Material & Furniture Selection", desc: "Review samples, finishes, fabrics and custom furniture drawings before production." },
+      { step: "04", title: "Execution & Styling", desc: "Coordinate production, site work, installation and final styling as per the agreed scope." }
+    ],
+    faqs: [
+      {
+        question: "What is modern Indian interior design?",
+        answer: "It is a style that combines Indian materials, crafts and colours, such as jaali, cane, brass, carved wood, stone and handloom textiles, with clean, contemporary layouts and furniture. The result feels Indian without looking cluttered or overly traditional."
+      },
+      {
+        question: "Can modern Indian design work in a small 2 BHK apartment?",
+        answer: "Yes. In smaller homes, use one or two focal elements, such as a jaali partition, a compact pooja unit or a cane accent chair, and keep the base palette light so the rooms still feel open."
+      },
+      {
+        question: "Can I mix Indian and contemporary styles in one home?",
+        answer: "Yes, and many homeowners do. A common approach is a more traditional living room and pooja area with contemporary kitchens, bedrooms and storage, connected by a consistent colour palette and wood tone."
+      },
+      {
+        question: "How is the cost of an Indian-style interior decided?",
+        answer: "Cost depends on the rooms included, material choices (hand-carved vs CNC work, solid wood vs engineered board, natural vs printed finishes), custom furniture and site work. IDC prepares quotations based on your confirmed floor plan and selected specifications."
+      },
+      {
+        question: "Does IDC design modern Indian interiors across Bangalore?",
+        answer: "IDC takes residential interior consultations across Bangalore. Scope, site-visit availability and timelines are confirmed for each property after reviewing the brief."
+      }
+    ]
+  },
+  {
     id: "home-renovation",
     slug: "home-renovation",
     metaTitle: "Home Renovation & Flat Remodeling Contractors Bangalore | IDC",

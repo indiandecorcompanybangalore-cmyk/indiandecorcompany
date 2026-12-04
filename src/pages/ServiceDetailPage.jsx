@@ -197,6 +197,34 @@ export const ServiceDetailPage = () => {
                 </div>
               </div>
 
+              {service.designGuide?.length > 0 && (
+                <div style={{ marginBottom: '52px' }}>
+                  <span style={{ fontSize: '0.75rem', color: 'var(--color-gold)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.12em' }}>
+                    DESIGN GUIDE
+                  </span>
+                  <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.6rem', color: '#111827', margin: '6px 0 20px 0', fontWeight: 600 }}>
+                    Planning {service.title} for Your Home
+                  </h2>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '22px' }}>
+                    {service.designGuide.map((g) => (
+                      <div key={g.heading} style={{ borderLeft: '3px solid var(--color-gold)', paddingLeft: '18px' }}>
+                        <h3 style={{ fontSize: '1.08rem', fontWeight: 600, color: '#111827', marginBottom: '8px' }}>{g.heading}</h3>
+                        <p style={{ fontSize: '0.92rem', color: '#4B5563', lineHeight: 1.7, marginBottom: '8px' }}>{g.text}</p>
+                        {g.links?.length > 0 && (
+                          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 18px' }}>
+                            {g.links.map((l) => (
+                              <Link key={l.href} to={l.href} style={{ fontSize: '0.85rem', color: '#765A35', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                                {l.label} <ArrowRight size={13} />
+                              </Link>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* Step-by-Step Execution Process */}
               <div style={{ marginBottom: '52px' }}>
                 <span style={{ fontSize: '0.75rem', color: 'var(--color-gold)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.12em' }}>
