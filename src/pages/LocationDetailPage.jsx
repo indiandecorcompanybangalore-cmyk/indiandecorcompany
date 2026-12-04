@@ -13,6 +13,8 @@ export const LocationDetailPage = () => {
 
   const location = bangaloreLocations.find(l => l.slug === slug) || bangaloreLocations[0];
   const highlightProject = location.highlightProjectSlug ? projectsData.find(p => p.slug === location.highlightProjectSlug) : null;
+  const nearbyProjects = (location.nearbyProjectSlugs || []).map(s => projectsData.find(p => p.slug === s)).filter(Boolean);
+  const nearbyLocations = (location.nearbyLocationSlugs || []).map(s => bangaloreLocations.find(l => l.slug === s)).filter(Boolean);
 
   return (
     <div style={{ minHeight: '100vh', overflowX: 'hidden' }}>
@@ -112,6 +114,53 @@ export const LocationDetailPage = () => {
                 </div>
               </div>
 
+              {/* Local Planning Guide */}
+              {location.planningGuide?.length > 0 && (
+                <div style={{ marginBottom: '48px' }}>
+                  <span style={{ fontSize: '0.72rem', color: 'var(--color-gold)', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 700 }}>
+                    LOCAL PLANNING GUIDE
+                  </span>
+                  <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.6rem', color: '#111827', margin: '6px 0 18px 0', fontWeight: 600 }}>
+                    Planning Interiors in {location.name.split(',')[0]}
+                  </h3>
+                  <div style={{ display: 'grid', gap: '16px' }}>
+                    {location.planningGuide.map((g, idx) => (
+                      <div key={idx} style={{ backgroundColor: '#FFFFFF', border: '1px solid #E5E7EB', borderRadius: '12px', padding: '20px 22px' }}>
+                        <h4 style={{ fontSize: '1.05rem', color: '#111827', fontWeight: 600, marginBottom: '8px' }}>{g.heading}</h4>
+                        <p style={{ fontSize: '0.9rem', color: '#4B5563', lineHeight: 1.7, marginBottom: '10px' }}>{g.text}</p>
+                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '14px' }}>
+                          {(g.links || []).map((lnk, i) => (
+                            <Link key={i} to={lnk.href} style={{ fontSize: '0.84rem', color: '#765A35', fontWeight: 600 }}>{lnk.label} &rarr;</Link>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Nearby Projects (outside this locality) */}
+              {nearbyProjects.length > 0 && (
+                <div style={{ marginBottom: '48px' }}>
+                  <span style={{ fontSize: '0.72rem', color: 'var(--color-gold)', letterSpacing: '0.12em', textTransform: 'uppercase', fontWeight: 700 }}>
+                    NEARBY PROJECT
+                  </span>
+                  <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.6rem', color: '#111827', margin: '6px 0 12px 0', fontWeight: 600 }}>
+                    Published IDC Work Near {location.name.split(',')[0]}
+                  </h3>
+                  {location.nearbyProjectNote && <p style={{ fontSize: '0.88rem', color: '#6B7280', lineHeight: 1.6, marginBottom: '14px' }}>{location.nearbyProjectNote}</p>}
+                  {nearbyProjects.map(np => (
+                    <Link key={np.slug} to={`/projects/${np.slug}/`} style={{ display: 'flex', gap: '16px', alignItems: 'center', border: '1px solid #E5E7EB', borderRadius: '12px', padding: '14px', textDecoration: 'none', marginBottom: '10px', backgroundColor: '#FFFFFF' }}>
+                      <img src={np.image} alt={np.title} style={{ width: '96px', height: '72px', objectFit: 'cover', borderRadius: '8px' }} />
+                      <div>
+                        <h4 style={{ fontSize: '1rem', color: '#111827', fontWeight: 600 }}>{np.title}</h4>
+                        <p style={{ fontSize: '0.82rem', color: '#6B7280' }}>{np.location} • {np.area} • {np.scope}</p>
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              )}
+
               {/* Featured Project in this Location */}
               {highlightProject && (
                 <div style={{ marginBottom: '48px' }}>
@@ -122,7 +171,7 @@ export const LocationDetailPage = () => {
                     Related IDC Project
                   </h3>
                   <Link
-                    to={`/projects/${highlightProject.slug}`}
+                    to={`/projects/${highlightProject.slug}/`}
                     style={{
                       display: 'block',
                       borderRadius: '14px',
@@ -142,13 +191,25 @@ export const LocationDetailPage = () => {
                         <h4 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.35rem', color: '#111827', marginBottom: '4px', fontWeight: 600 }}>
                           {highlightProject.title}
                         </h4>
-                        <p style={{ fontSize: '0.84rem', color: '#6B7280' }}>{highlightProject.location} • {highlightProject.area}</p>
+                        <p style={{ fontSize: '0.84rem', color: '#6B7280' }}>{highlightProject.location} • {highlightProject.area}{highlightProject.timeline ? ` • ${highlightProject.timeline}` : ''}</p>
+                        {highlightProject.scope && <p style={{ fontSize: '0.82rem', color: '#4B5563', marginTop: '4px' }}>{highlightProject.scope}</p>}
                       </div>
                       <div className="btn-circle-action">
                         <ArrowRight size={16} />
                       </div>
                     </div>
                   </Link>
+                </div>
+              )}
+
+              {nearbyLocations.length > 0 && (
+                <div style={{ marginBottom: '48px' }}>
+                  <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.3rem', color: '#111827', marginBottom: '12px', fontWeight: 600 }}>Nearby Service Areas</h3>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+                    {nearbyLocations.map(nl => (
+                      <Link key={nl.slug} to={`/locations/${nl.slug}/`} style={{ fontSize: '0.84rem', color: '#1F2937', border: '1px solid #E5E7EB', borderRadius: '999px', padding: '6px 14px', textDecoration: 'none' }}>Interior designers in {nl.name.split(',')[0]}</Link>
+                    ))}
+                  </div>
                 </div>
               )}
 

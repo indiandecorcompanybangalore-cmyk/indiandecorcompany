@@ -80,9 +80,9 @@ export const bangaloreLocations = [
     id: "sarjapur-road",
     slug: "sarjapur-road",
     name: "Sarjapur Road, Bangalore",
-    metaTitle: "Home Interiors in Sarjapur Road, Bangalore | IDC",
-    metaDescription: "Home interiors on Sarjapur Road: Turnkey design for apartments & villas, modular kitchens, wardrobes & custom woodwork. Book a design consultation with IDC.",
-    headline: "Residential Interior Design on Sarjapur Road, Bengaluru",
+    metaTitle: "Interior Designers in Sarjapur Road, Bangalore | IDC",
+    metaDescription: "Interior designers for Sarjapur Road apartments and villas: modular kitchens, wardrobes, turnkey interiors and cost planning. Book a consultation with IDC.",
+    headline: "Interior Designers on Sarjapur Road for Apartments & Villas",
     heroImage: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
     description: "Indian Decor Company offers residential interior design consultations for properties on Sarjapur Road, Bengaluru. Each project is assessed individually for site access, requirements, timeline, and budget.",
     localConsiderations: [
@@ -91,10 +91,20 @@ export const bangaloreLocations = [
       "Confirm material delivery routes, lift dimensions, and installation access with the property or community management."
     ],
     highlightProjectSlug: null,
+    nearbyProjectSlugs: ["executive-residence-bellandur-bangalore"],
+    nearbyProjectNote: "IDC does not currently publish a completed project located on Sarjapur Road. The closest published example is a 3 BHK residence in neighbouring Bellandur, shown here for reference only.",
+    planningGuide: [
+      { heading: "New apartment handovers on Sarjapur Road", text: "Much of the Sarjapur Road corridor is made up of newer high-rise apartments and gated villa communities. If you are waiting for possession, you can start with the builder floor plan, then confirm every dimension after handover before any modular unit goes into production.", links: [{ label: "2 BHK interior cost guide", href: "/blog/2bhk-interior-design-cost-in-bangalore/" }, { label: "3 BHK interior cost guide", href: "/blog/3bhk-interior-design-cost-in-bangalore/" }] },
+      { heading: "Villas and larger homes", text: "Villa and duplex projects usually need staircase, double-height and multi-level lighting decisions early, plus a clear split between built-in joinery and loose furniture.", links: [{ label: "Luxury villa interiors", href: "/services/luxury-villa-interiors/" }, { label: "Custom furniture", href: "/services/custom-furniture/" }] },
+      { heading: "Kitchens and storage", text: "List appliances, utility needs and storage per room before the first layout review so kitchen and wardrobe drawings reflect how the home will actually be used.", links: [{ label: "Modular kitchens", href: "/services/modular-kitchen/" }, { label: "Wardrobe design", href: "/services/wardrobe-design/" }] },
+      { heading: "Comparing quotes", text: "Ask every firm to price the same written scope, including materials, hardware, installation, exclusions and taxes, so estimates can be compared fairly.", links: [{ label: "Bangalore interior cost guide", href: "/blog/interior-design-cost-in-bangalore-guide/" }, { label: "Turnkey interiors", href: "/services/turnkey-interior-solutions/" }] }
+    ],
+    nearbyLocationSlugs: ["bellandur", "hsr-layout", "koramangala", "electronic-city", "whitefield"],
     localExpertise: "A Sarjapur Road project brief can be made more practical by recording handover dates, room use, work-from-home needs, and building access conditions. These details help the team assess an appropriate scope before committing to a schedule.",
     faqs: [
       { question: "Can IDC plan interiors for a new apartment on Sarjapur Road?", answer: "IDC can review new-apartment requirements in its Bangalore service area. Share the floor plan, expected handover date, and preferred scope so feasibility and site availability can be confirmed." },
       { question: "When should I start interior planning after booking a home?", answer: "You can begin discussing requirements using the floor plan, but verify dimensions and site conditions after access is available. Avoid treating preliminary drawings as final measurements." },
+      { question: "Do you have completed projects on Sarjapur Road?", answer: "IDC does not currently publish a completed Sarjapur Road project on this website. You can review published projects, including a 3 BHK residence in neighbouring Bellandur, and ask the team for relevant references during your consultation." },
       { question: "Are site visits guaranteed in this area?", answer: "No. Site visits depend on project fit, schedule, and access permissions. Contact IDC to confirm availability for your property." }
     ]
   },
@@ -112,10 +122,17 @@ export const bangaloreLocations = [
       "For homes used as workspaces, plan task lighting, power access, and a defined work zone without blocking everyday movement.",
       "Check building rules for contractor entry, service-lift slots, deliveries, and work hours before agreeing an installation sequence."
     ],
-    highlightProjectSlug: null,
+    highlightProjectSlug: "executive-residence-bellandur-bangalore",
+    planningGuide: [
+      { heading: "3 BHK apartments used for hybrid work", text: "Many Bellandur homes double as workplaces for people working along the Outer Ring Road. Decide early which room hosts a desk, how calls stay private, and where power and data points need to go.", links: [{ label: "3 BHK interior cost guide", href: "/blog/3bhk-interior-design-cost-in-bangalore/" }, { label: "Residential interiors", href: "/services/residential-interiors/" }] },
+      { heading: "Compact 2 BHK layouts", text: "In smaller apartments, plan furniture sizes, door swings and storage together so circulation stays clear.", links: [{ label: "2 BHK interior cost guide", href: "/blog/2bhk-interior-design-cost-in-bangalore/" }, { label: "Wardrobe design", href: "/services/wardrobe-design/" }] },
+      { heading: "Kitchens, ceilings and lighting", text: "Coordinate kitchen layout, false ceiling and lighting drawings before work begins so electrical and plumbing points are fixed once.", links: [{ label: "Modular kitchens", href: "/services/modular-kitchen/" }, { label: "False ceiling & lighting", href: "/services/false-ceiling/" }] }
+    ],
+    nearbyLocationSlugs: ["sarjapur-road", "hsr-layout", "koramangala", "marathahalli", "whitefield"],
     localExpertise: "For a Bellandur home, the best starting point is a measured layout and a clear list of daily routines. That makes it easier to balance storage, work areas, lighting, and the building's practical access requirements.",
     faqs: [
       { question: "Does IDC handle apartment interiors in Bellandur?", answer: "Bellandur is part of the Bangalore service coverage described by IDC. The team can confirm project fit and availability after reviewing your property, scope, and timeline." },
+      { question: "Have you completed an apartment project in Bellandur?", answer: "Yes. The Executive 3 BHK Residence on this website is a turnkey Bellandur apartment project covering a modular kitchen, custom wardrobes and false ceilings. Open the project page for its scope, timeline and materials." },
       { question: "What information helps with an initial estimate?", answer: "A floor plan, approximate area, room list, required services, material preferences, and target timeline help with an initial discussion. Final pricing follows measurements and a defined specification." },
       { question: "Can work be planned around apartment association rules?", answer: "Yes. Share the applicable access, work-hour, and delivery rules early so the schedule and execution plan can account for them." }
     ]

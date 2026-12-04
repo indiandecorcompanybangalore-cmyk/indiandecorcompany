@@ -605,6 +605,23 @@ for (const loc of bangaloreLocations) {
           <h2>Local Architecture & Design Specialization</h2>
           <p>${loc.localExpertise}</p>
         </section>
+        ${loc.planningGuide?.length ? `<section>
+          <h2>Planning Interiors in ${loc.name.split(',')[0]}</h2>
+          ${loc.planningGuide.map(g => `<h3>${g.heading}</h3><p>${g.text}</p><p>${(g.links || []).map(l => `<a href="${l.href}">${l.label}</a>`).join(' | ')}</p>`).join('')}
+        </section>` : ''}
+        ${(() => { const hp = loc.highlightProjectSlug ? projectsData.find(p => p.slug === loc.highlightProjectSlug) : null; return hp ? `<section>
+          <h2>Related IDC Project in ${loc.name.split(',')[0]}</h2>
+          <p><a href="/projects/${hp.slug}/">${hp.title}</a> — ${hp.location}, ${hp.area}${hp.timeline ? `, ${hp.timeline}` : ''}. Scope: ${hp.scope}.</p>
+        </section>` : ''; })()}
+        ${(() => { const nps = (loc.nearbyProjectSlugs || []).map(s => projectsData.find(p => p.slug === s)).filter(Boolean); return nps.length ? `<section>
+          <h2>Published IDC Work Near ${loc.name.split(',')[0]}</h2>
+          ${loc.nearbyProjectNote ? `<p>${loc.nearbyProjectNote}</p>` : ''}
+          <ul>${nps.map(p => `<li><a href="/projects/${p.slug}/">${p.title}</a> — ${p.location}, ${p.area}. Scope: ${p.scope}.</li>`).join('')}</ul>
+        </section>` : ''; })()}
+        ${(() => { const nls = (loc.nearbyLocationSlugs || []).map(s => bangaloreLocations.find(l => l.slug === s)).filter(Boolean); return nls.length ? `<section>
+          <h2>Nearby Service Areas</h2>
+          <ul>${nls.map(l => `<li><a href="/locations/${l.slug}/">Interior designers in ${l.name.split(',')[0]}</a></li>`).join('')}</ul>
+        </section>` : ''; })()}
         <section>
           <h2>Frequently Asked Questions in ${loc.name}</h2>
           <dl>

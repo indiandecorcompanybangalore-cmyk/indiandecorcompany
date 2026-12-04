@@ -168,8 +168,8 @@ export const projectsData = [
     slug: "executive-residence-bellandur-bangalore",
     title: "Executive 3 BHK Residence",
     location: "Bellandur, Bangalore",
-    category: "Commercial",
-    subCategory: "Turnkey Turnkey",
+    category: "Residential",
+    subCategory: "Apartment Interiors",
     image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
     gallery: [
       "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
@@ -186,7 +186,7 @@ export const projectsData = [
     metaDescription: "Contemporary 3 BHK apartment interior in Bellandur, Bangalore. Engineered for hybrid professionals with acoustic home offices, modular kitchen, and storage.",
     overview: "A sleek, highly organized 3 BHK apartment tailored for two senior tech leaders working hybrid in the ORR corridor.",
     challenge: "Integrating dual ergonomic work-from-home acoustic pods that easily convert into guest reading nooks.",
-    approach: "Engineered fold-away acoustic acoustic fluted partitions with integrated magnetic cable organizers and concealed ambient strip lights.",
+    approach: "Engineered fold-away acoustic fluted partitions with integrated magnetic cable organizers and concealed ambient strip lights.",
     materialsUsed: ["Smoked Oak Laminate", "Anti-fingerprint Matte Finishes", "Brushed Bronze", "Quartzite"],
     productsUsedIds: ["linear-console", "vogue-dining-chair"],
     testimonial: {
