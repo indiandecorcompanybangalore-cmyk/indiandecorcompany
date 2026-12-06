@@ -91,7 +91,6 @@ export const bangaloreLocations = [
       "Confirm material delivery routes, lift dimensions, and installation access with the property or community management."
     ],
     highlightProjectSlug: null,
-    nearbyProjectSlugs: ["executive-residence-bellandur-bangalore"],
     localServices: [
       { title: "Possession-ready modular kitchens", href: "/services/modular-kitchen/", text: "New Sarjapur Road towers usually hand over with a bare or builder-standard kitchen. Plan cabinet runs, appliance housings, chimney ducting and utility-area storage against the measured site, not just the brochure plan." },
       { title: "Villa and row-house interiors", href: "/services/luxury-villa-interiors/", text: "Gated villa communities along the corridor need staircase, double-height living and multi-level lighting decisions, plus planning for each floor's storage and family use." },
@@ -106,7 +105,6 @@ export const bangaloreLocations = [
       buttonLabel: "Book a Sarjapur Road Consultation",
       whatsappText: "Hi IDC Team, I have a property on Sarjapur Road and would like a consultation for interiors."
     },
-    nearbyProjectNote: "IDC does not currently publish a completed project located on Sarjapur Road. The closest published example is a 3 BHK residence in neighbouring Bellandur, shown here for reference only.",
     planningGuide: [
       { heading: "New apartment handovers on Sarjapur Road", text: "Much of the Sarjapur Road corridor is made up of newer high-rise apartments and gated villa communities. If you are waiting for possession, you can start with the builder floor plan, then confirm every dimension after handover before any modular unit goes into production.", links: [{ label: "2 BHK interior cost guide", href: "/blog/2bhk-interior-design-cost-in-bangalore/" }, { label: "3 BHK interior cost guide", href: "/blog/3bhk-interior-design-cost-in-bangalore/" }] },
       { heading: "Villas and larger homes", text: "Villa and duplex projects usually need staircase, double-height and multi-level lighting decisions early, plus a clear split between built-in joinery and loose furniture.", links: [{ label: "Luxury villa interiors", href: "/services/luxury-villa-interiors/" }, { label: "Custom furniture", href: "/services/custom-furniture/" }] },
@@ -119,7 +117,7 @@ export const bangaloreLocations = [
       { question: "Can IDC plan interiors for a new apartment on Sarjapur Road?", answer: "IDC can review new-apartment requirements in its Bangalore service area. Share the floor plan, expected handover date, and preferred scope so feasibility and site availability can be confirmed." },
       { question: "Do you design interiors for villas in Sarjapur Road gated communities?", answer: "Villa and row-house interiors can be reviewed as part of IDC\u2019s Bangalore residential service. Share the floor plans for each level, community guidelines and the rooms in scope so feasibility can be confirmed." },
       { question: "When should I start interior planning after booking a home?", answer: "You can begin discussing requirements using the floor plan, but verify dimensions and site conditions after access is available. Avoid treating preliminary drawings as final measurements." },
-      { question: "Do you have completed projects on Sarjapur Road?", answer: "IDC does not currently publish a completed Sarjapur Road project on this website. You can review published projects, including a 3 BHK residence in neighbouring Bellandur, and ask the team for relevant references during your consultation." },
+      { question: "Do you have completed projects on Sarjapur Road?", answer: "IDC does not currently publish a completed Sarjapur Road project on this website. You can ask the team about relevant references during your consultation." },
       { question: "Are site visits guaranteed in this area?", answer: "No. Site visits depend on project fit, schedule, and access permissions. Contact IDC to confirm availability for your property." }
     ]
   },
@@ -137,7 +135,7 @@ export const bangaloreLocations = [
       "For homes used as workspaces, plan task lighting, power access, and a defined work zone without blocking everyday movement.",
       "Check building rules for contractor entry, service-lift slots, deliveries, and work hours before agreeing an installation sequence."
     ],
-    highlightProjectSlug: "executive-residence-bellandur-bangalore",
+    highlightProjectSlug: null,
     localServices: [
       { title: "Work-from-home study and guest rooms", href: "/services/residential-interiors/", text: "Many Bellandur flats sit close to the Outer Ring Road tech parks. A dual-use study that works as a guest room needs a fold-away bed or sofa-cum-bed, cable management, task lighting and acoustic soft furnishing." },
       { title: "Kitchen upgrades in existing flats", href: "/services/modular-kitchen/", text: "Older Bellandur apartments often need a kitchen replacement rather than a new install. Survey existing plumbing, gas and electrical points first so the new layout avoids unnecessary breaking." },
@@ -153,7 +151,7 @@ export const bangaloreLocations = [
     localExpertise: "For a Bellandur home, the best starting point is a measured layout and a clear list of daily routines. That makes it easier to balance storage, work areas, lighting, and the building's practical access requirements.",
     faqs: [
       { question: "Does IDC handle apartment interiors in Bellandur?", answer: "Bellandur is part of the Bangalore service coverage described by IDC. The team can confirm project fit and availability after reviewing your property, scope, and timeline." },
-      { question: "Have you completed an apartment project in Bellandur?", answer: "Yes. The Executive 3 BHK Residence on this website is a turnkey Bellandur apartment project covering a modular kitchen, custom wardrobes and false ceilings. Open the project page for its scope, timeline and materials." },
+      { question: "Can I see examples of IDC\u2019s work in Bellandur?", answer: "IDC does not currently publish a verified completed project in Bellandur on this website. You can ask the team about relevant references during your consultation, and review the planning guidance on this page to prepare your brief." },
       { question: "What information helps with an initial estimate?", answer: "A floor plan, approximate area, room list, required services, material preferences, and target timeline help with an initial discussion. Final pricing follows measurements and a defined specification." },
       { question: "Can you renovate an apartment we are still living in?", answer: "A lived-in renovation can be phased room by room with protection for furniture and floors. Share your household routine and association work hours so a practical sequence can be discussed." },
       { question: "Can work be planned around apartment association rules?", answer: "Yes. Share the applicable access, work-hour, and delivery rules early so the schedule and execution plan can account for them." }
