@@ -290,8 +290,8 @@ export const bangaloreLocations = [
         answer: "Turnkey luxury villa interiors in Whitefield typically range from ₹25 Lakhs to ₹75 Lakhs, depending on imported stone, Italian veneers, smart automation, and custom furniture."
       },
       {
-        question: "Do you have completed projects in Whitefield that I can inspect?",
-        answer: "Yes, IDC has handed over multiple completed villas and penthouses in Whitefield. Site visits can be arranged with homeowner consent upon request."
+        question: "Can I see examples of IDC\u2019s work in Whitefield?",
+        answer: "You can review the projects published on this website and ask the team about relevant references during your consultation. Any visit to a client\u2019s home depends on that homeowner\u2019s consent."
       }
     ]
   },

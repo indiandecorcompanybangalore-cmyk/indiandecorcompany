@@ -162,37 +162,5 @@ export const projectsData = [
       author: "Vikram Sen",
       role: "Founder, Roast & Toast"
     }
-  },
-  {
-    id: "executive-residence-bellandur",
-    slug: "executive-residence-bellandur-bangalore",
-    title: "Executive 3 BHK Residence",
-    location: "Bellandur, Bangalore",
-    category: "Residential",
-    subCategory: "Apartment Interiors",
-    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-    gallery: [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    beforeImage: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
-    afterImage: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
-    area: "2,600 sq.ft",
-    timeline: "9 Weeks",
-    year: "2024",
-    style: "Warm Contemporary Minimalist",
-    scope: "Turnkey Interiors, Modular Kitchen, Custom Wardrobes & False Ceilings",
-    client: "Ananya & Rohan Deshmukh",
-    metaDescription: "Contemporary 3 BHK apartment interior in Bellandur, Bangalore. Engineered for hybrid professionals with acoustic home offices, modular kitchen, and storage.",
-    overview: "A sleek, highly organized 3 BHK apartment tailored for two senior tech leaders working hybrid in the ORR corridor.",
-    challenge: "Integrating dual ergonomic work-from-home acoustic pods that easily convert into guest reading nooks.",
-    approach: "Engineered fold-away acoustic fluted partitions with integrated magnetic cable organizers and concealed ambient strip lights.",
-    materialsUsed: ["Smoked Oak Laminate", "Anti-fingerprint Matte Finishes", "Brushed Bronze", "Quartzite"],
-    productsUsedIds: ["linear-console", "vogue-dining-chair"],
-    testimonial: {
-      quote: "IDC handled everything from 3D design to the final handover on the exact promised date. Outstanding finish and durability.",
-      author: "Rohan Deshmukh",
-      role: "VP Engineering, Bellandur"
-    }
   }
 ];
