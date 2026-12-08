@@ -44,7 +44,7 @@ routes.push({
     <header>
       <h1>Interior Designers in Bangalore for Homes &amp; Workspaces</h1>
       <p>Explore Indian Decor Company’s interior design services for homes, offices, and commercial spaces in Bangalore, including turnkey interiors, modular solutions, and custom furniture.</p>
-      <p>Popular research guides: <a href="/blog/2bhk-interior-design-cost-in-bangalore/">2 BHK Interior Cost</a> | <a href="/blog/3bhk-interior-design-cost-in-bangalore/">3 BHK Interior Cost</a> | <a href="/services/modular-kitchen/">Modular Kitchens</a> | <a href="/furniture-manufacturer/">Bangalore Workshop</a> | <a href="/materials/">Material Standards</a></p>
+      <p>Popular research guides: <a href="/services/modern-indian-interior-design/">Modern Indian Interiors</a> | <a href="/blog/2bhk-interior-design-cost-in-bangalore/">2 BHK Interior Cost</a> | <a href="/blog/3bhk-interior-design-cost-in-bangalore/">3 BHK Interior Cost</a> | <a href="/services/modular-kitchen/">Modular Kitchens</a> | <a href="/furniture-manufacturer/">Bangalore Workshop</a> | <a href="/materials/">Material Standards</a></p>
     </header>
     <main>
       <section>
@@ -79,6 +79,11 @@ routes.push({
           }).join('')}
         </ul>
         <p><a href="/projects/">Browse all interior projects</a></p>
+      </section>
+      <section>
+        <h2>Modern Indian &amp; Indian Contemporary Interior Design</h2>
+        <p>Want a home that feels Indian without looking heavy or themed? Our modern Indian interiors pair a calm, contemporary layout with a few well-placed Indian elements such as jaali screens, cane, brass, carved wood, stone and handloom textiles, plus pooja units planned for Bangalore apartments.</p>
+        <p><a href="/services/modern-indian-interior-design/">Explore modern Indian interior design in Bangalore</a></p>
       </section>
       <section>
         <h2>Plan Your Interior Design Scope and Budget</h2>

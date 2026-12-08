@@ -309,6 +309,8 @@ export const HomePage = () => {
             {/* Popular Guides Contextual Strip */}
             <div style={{ marginTop: '24px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '10px', fontSize: '0.78rem', color: '#9CA3AF' }}>
               <span style={{ color: 'var(--color-gold)', fontWeight: 600, letterSpacing: '0.05em' }}>POPULAR:</span>
+              <Link to="/services/modern-indian-interior-design/" style={{ color: '#E5E7EB', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Modern Indian Interiors</Link>
+              <span style={{ color: 'rgba(255, 255, 255, 0.2)' }}>•</span>
               <Link to="/blog/2bhk-interior-design-cost-in-bangalore/" style={{ color: '#E5E7EB', textDecoration: 'underline', textUnderlineOffset: '3px' }}>2 BHK Cost Guide</Link>
               <span style={{ color: 'rgba(255, 255, 255, 0.2)' }}>•</span>
               <Link to="/blog/3bhk-interior-design-cost-in-bangalore/" style={{ color: '#E5E7EB', textDecoration: 'underline', textUnderlineOffset: '3px' }}>3 BHK Cost Guide</Link>
@@ -750,6 +752,17 @@ export const HomePage = () => {
             <Link to="/services/office-interiors/" style={{ color: '#765A35', fontWeight: 600 }}>Office interiors <ArrowRight size={14} /></Link>
             <Link to="/services/turnkey-interior-solutions/" style={{ color: '#765A35', fontWeight: 600 }}>Turnkey interiors <ArrowRight size={14} /></Link>
             <Link to="/services/luxury-villa-interiors/" style={{ color: '#765A35', fontWeight: 600 }}>Luxury villa interiors <ArrowRight size={14} /></Link>
+          </div>
+          <div style={{ maxWidth: '820px', backgroundColor: '#FFFFFF', border: '1px solid #E7E1D6', borderLeft: '4px solid var(--color-gold)', borderRadius: '8px', padding: '22px 24px', marginBottom: '24px' }}>
+            <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.45rem', margin: '0 0 8px', color: '#14161A' }}>
+              Modern Indian &amp; Indian Contemporary Interior Design
+            </h3>
+            <p style={{ color: '#4B5563', lineHeight: 1.75, margin: '0 0 14px' }}>
+              Want a home that feels Indian without looking heavy or themed? Our modern Indian interiors pair a calm, contemporary layout with a few well-placed Indian elements such as jaali screens, cane, brass, carved wood, stone and handloom textiles, plus pooja units planned for Bangalore apartments.
+            </p>
+            <Link to="/services/modern-indian-interior-design/" style={{ color: '#765A35', fontWeight: 700 }}>
+              Explore modern Indian interior design in Bangalore <ArrowRight size={14} />
+            </Link>
           </div>
           <p style={{ maxWidth: '820px', color: '#4B5563', lineHeight: 1.75 }}>
             Compare estimates using the same written scope, including inclusions, exclusions, materials, installation and taxes. Explore our <Link to="/blog/2bhk-interior-design-cost-in-bangalore/" style={{ color: '#765A35', fontWeight: 600 }}>2 BHK flat cost guide</Link>, <Link to="/blog/3bhk-interior-design-cost-in-bangalore/" style={{ color: '#765A35', fontWeight: 600 }}>3 BHK apartment cost breakdown</Link>, or the overarching <Link to="/blog/interior-design-cost-in-bangalore-guide/" style={{ color: '#765A35', fontWeight: 600 }}>Bangalore cost-planning guide</Link>. You can also <Link to="/projects/" style={{ color: '#765A35', fontWeight: 600 }}>browse project examples</Link> or <Link to="/contact/" style={{ color: '#765A35', fontWeight: 600 }}>contact IDC</Link> to discuss your requirements.

@@ -11,3 +11,5 @@ http://indiandecorcompany.in/*       https://indiandecorcompany.in/:splat  301!
 /projects/executive-residence-bellandur-bangalore             https://indiandecorcompany.in/projects/ 301!
 /projects/executive-residence-bellandur-bangalore/            https://indiandecorcompany.in/projects/ 301!
 /shop/dining-furniture/round-coffee-table                   https://indiandecorcompany.in/shop/sofas-seating/round-coffee-table/ 301!
+/blog/best-modular-kitchen-designs-bangalore    https://indiandecorcompany.in/services/modular-kitchen/ 301!
+/blog/best-modular-kitchen-designs-bangalore/   https://indiandecorcompany.in/services/modular-kitchen/ 301!
