@@ -216,6 +216,21 @@ export const ManufacturingPage = () => {
         </div>
       </section>
 
+      <section style={{ backgroundColor: '#FFFFFF', color: '#111827', padding: '0 0 70px 0' }}>
+        <div className="container-custom" style={{ maxWidth: '860px' }}>
+          <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.6rem', color: '#111827', marginBottom: '12px', fontWeight: 600 }}>
+            Modular Storage &amp; Furniture Lines
+          </h2>
+          <p style={{ fontSize: '0.94rem', color: '#4B5563', lineHeight: 1.75 }}>
+            Looking for kitchens, wardrobes, lofts or TV units rather than loose furniture? See our{' '}
+            <Link to="/services/modular-furniture/" style={{ color: '#765A35', fontWeight: 600 }}>modular storage furniture in Bangalore</Link>,{' '}
+            <Link to="/services/modular-kitchen/" style={{ color: '#765A35', fontWeight: 600 }}>modular kitchens</Link> and{' '}
+            <Link to="/services/wardrobe-design/" style={{ color: '#765A35', fontWeight: 600 }}>wardrobe design</Link>. For sofas, beds and dining tables made for your home, see{' '}
+            <Link to="/services/custom-furniture/" style={{ color: '#765A35', fontWeight: 600 }}>custom furniture</Link>.
+          </p>
+        </div>
+      </section>
+
       {/* =========================================================================
           SECTION 3: BOTTOM CTA
           ========================================================================= */}

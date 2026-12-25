@@ -388,8 +388,8 @@ export const servicesData = [
   {
     id: "modular-furniture",
     slug: "modular-furniture",
-    metaTitle: "Modular Furniture Manufacturers in Bangalore | Turnkey IDC",
-    metaDescription: "Factory-direct modular furniture in Bangalore: Precision-crafted modular kitchens, wardrobes, TV entertainment consoles & vanity units built to order.",
+    metaTitle: "Modular Furniture & Storage Manufacturers in Bangalore | IDC",
+    metaDescription: "Modular storage furniture in Bangalore: kitchens, wardrobes, lofts, TV units, shoe racks and vanities planned to your layout. Compare materials and book a consult.",
     title: "Modular Furniture",
     shortDesc: "Modular kitchens, sliding wardrobes, TV consoles, and vanity storage planned for individual homes and layouts.",
     heroImage: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1400&q=85",
@@ -404,6 +404,38 @@ export const servicesData = [
       "German Blum / Hettich soft-close hardware integration"
     ],
     overview: "Our modular furniture line combines German CNC edge-banding precision with calibrated moisture-resistant boards. Every cabinet is manufactured off-site in our Bangalore workshop with micron-level tolerances.",
+    designGuide: [
+      {
+        heading: "What counts as modular storage furniture?",
+        text: "Modular storage furniture is built as standard-sized cabinets (carcasses) with shutters, drawers and fittings that are made off-site and assembled in your home. In Bangalore apartments it usually covers modular kitchens, bedroom wardrobes, loft units above wardrobes and doors, TV and media units, shoe racks at the entrance, crockery units, study and work-from-home units, utility-area storage and bathroom vanities.",
+        links: [{ label: "Modular kitchens", href: "/services/modular-kitchen/" }, { label: "Wardrobe design", href: "/services/wardrobe-design/" }]
+      },
+      {
+        heading: "Modular furniture vs on-site carpentry vs custom furniture",
+        text: "Modular units suit kitchens, wardrobes and other storage where standard module sizes, clean edge-banding and replaceable hardware matter. On-site carpentry can fill odd corners and niches but depends more on site conditions. Custom furniture, such as sofas, beds and dining tables, is designed piece by piece. Many homes combine modular storage with a few custom pieces.",
+        links: [{ label: "Custom furniture for homes", href: "/services/custom-furniture/" }, { label: "Furniture manufacturing", href: "/furniture-manufacturer/" }]
+      },
+      {
+        heading: "Planning storage for a Bangalore apartment",
+        text: "List what each room needs to store before the first layout review: clothes and luggage, kitchen appliances and groceries, shoes at the entrance, cleaning supplies in the utility area, and pooja items if needed. Lofts help with seasonal and rarely used items, and sliding wardrobes save space in compact bedrooms. Planning every room together keeps finishes and handle styles consistent.",
+        links: [{ label: "2 BHK interior cost guide", href: "/blog/2bhk-interior-design-cost-in-bangalore/" }, { label: "3 BHK interior cost guide", href: "/blog/3bhk-interior-design-cost-in-bangalore/" }]
+      },
+      {
+        heading: "Materials, finishes and hardware to ask about",
+        text: "Ask which board is used where: boiling waterproof (BWP) plywood is commonly chosen for kitchen base units, sinks and vanities, while BWR plywood, HDHMR or MDF may be used for dry areas. Compare shutter finishes such as laminate, acrylic and PU paint for cost, scratch resistance and upkeep, and ask for the brand and model of hinges, drawer channels and lift-up fittings in writing.",
+        links: [{ label: "Material standards", href: "/materials/" }]
+      },
+      {
+        heading: "How to choose a modular furniture manufacturer in Bangalore",
+        text: "Before you sign, ask to see finish samples and, where possible, the workshop. Get a written specification that names the board grade, shutter finish and hardware brands; check what the warranty covers and for how long; and confirm who handles measurement, delivery, installation and after-sales adjustments. Compare quotes only when they price the same written scope.",
+        links: [{ label: "Our manufacturing workshop", href: "/furniture-manufacturer/" }, { label: "Contact IDC", href: "/contact/" }]
+      },
+      {
+        heading: "What affects the cost of modular furniture",
+        text: "The main cost drivers are the total running length or area of units, the board material, the shutter finish, the hardware and accessories (such as pull-outs, tall units and lift-ups), and lofts or glass profiles. An itemised quote that lists each unit with its size, material and fittings is the easiest way to see where the budget goes and what can be changed.",
+        links: [{ label: "Bangalore interior cost guide", href: "/blog/interior-design-cost-in-bangalore-guide/" }]
+      }
+    ],
     process: [
       { step: "01", title: "Laser Site Measurement", desc: "Sub-millimeter 3D laser measuring of all wall tolerances." },
       { step: "02", title: "Modular CAD Engineering", desc: "Detailed exploded drawings and hardware specifications." },
@@ -414,6 +446,18 @@ export const servicesData = [
       {
         question: "What core materials do you use for modular cabinets in Bangalore?",
         answer: "We utilize IS:710 Marine Grade BWP Plywood for wet areas (kitchens and vanities) and high-density exterior-grade MDF/HDHMR with 1mm anti-scratch laminates or PU finishes for dry areas."
+      },
+      {
+        question: "Which rooms can I furnish with modular storage?",
+        answer: "Modular storage is commonly used for kitchens, wardrobes, lofts, TV and media units, entrance shoe racks, crockery units, study units, utility areas and bathroom vanities. Share your floor plan and list of rooms so the scope can be planned together."
+      },
+      {
+        question: "Can modular furniture be moved to a new home later?",
+        answer: "Modular carcasses are assembled rather than built into the wall, so many units can be dismantled and refitted. Units made to fit a specific wall, loft or niche may need resizing or new panels in a different home, so discuss this before production if you expect to move."
+      },
+      {
+        question: "Do you make modular storage for offices?",
+        answer: "Office storage, workstations and pantry units are planned under IDC's office interiors service. Share your layout and headcount so the team can review the scope."
       }
     ]
   },

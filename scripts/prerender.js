@@ -343,6 +343,12 @@ routes.push({
       <h1>Custom Furniture Manufacturing in Bangalore</h1>
       <p>In-house factory precision, artisan joinery, and direct-from-workshop pricing for residential and commercial furniture.</p>
     </header>
+    <main>
+      <section>
+        <h2>Modular Storage &amp; Furniture Lines</h2>
+        <p>Looking for kitchens, wardrobes, lofts or TV units rather than loose furniture? See our <a href="/services/modular-furniture/">modular storage furniture in Bangalore</a>, <a href="/services/modular-kitchen/">modular kitchens</a> and <a href="/services/wardrobe-design/">wardrobe design</a>. For sofas, beds and dining tables made for your home, see <a href="/services/custom-furniture/">custom furniture</a>.</p>
+      </section>
+    </main>
   `
 });
 
